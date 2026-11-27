@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magia Cósmica 33 — Tarot, Alta Magia Ritual &amp; Tienda Holística</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0E0B10',
+            plum: '#19131C',
+            burgundy: '#7C2438',
+            gold: '#C9A45C',
+            goldLight: '#DFC388',
+            bone: '#F2ECE4',
+            mist: '#B4A8B8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Alex Brush"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --surface-primary: #0E0B10;
+      --surface-secondary: #19131C;
+      --ink-primary: #F2ECE4;
+      --ink-secondary: #B4A8B8;
+      --accent-gold: #C9A45C;
+      --accent-burgundy: #7C2438;
+      --hairline: rgba(201, 164, 92, 0.16);
+    }
+
+    body {
+      background-color: var(--surface-primary);
+      color: var(--ink-primary);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle film grain SVG noise overlay */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    .editorial-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+    }
+
+    .hairline-card {
+      background: linear-gradient(160deg, rgba(25, 19, 28, 0.85), rgba(14, 11, 16, 0.94));
+      border: 1px solid var(--hairline);
+      transition: border-color 0.4s ease, transform 0.4s ease;
+    }
+
+    .hairline-card:hover {
+      border-color: rgba(201, 164, 92, 0.42);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-inner {
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy/50 selection:text-bone pb-20 md:pb-0">
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Minimalist Sticky Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/75 backdrop-blur-md border-b border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <!-- Fine inline SVG emblem inspired by the account's burgundy/gold crescent & cauldron -->
+        <svg class="w-7 h-7 text-gold transition-transform duration-500 group-hover:rotate-12" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="16" cy="16" r="14" stroke-opacity="0.35" />
+          <path d="M18.5 7.5a8.5 8.5 0 1 0 5.5 14.9A7 7 0 1 1 18.5 7.5Z" />
+          <path d="M21 9v3M19.5 10.5h3" stroke-linecap="round" />
+        </svg>
+        <div class="leading-none">
+          <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-bone block">Magia Cósmica 33</span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-mist">Agostina Diaz · @magiiacosmica333</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.18em] text-mist">
+        <a href="#guia" class="hover:text-gold transition-colors">Guía 2 Pasos</a>
+        <a href="#catalogo" class="hover:text-gold transition-colors">Catálogo</a>
+        <a href="#sobre-mi" class="hover:text-gold transition-colors">Agostina</a>
+        <a href="#faq" class="hover:text-gold transition-colors">Dudas</a>
+      </nav>
+
+      <button onclick="toggleCart()" class="inline-flex items-center gap-2.5 px-4 py-2 border border-gold/35 bg-plum/70 hover:border-gold text-bone text-xs uppercase tracking-[0.16em] transition-colors">
+        <i data-lucide="shopping-bag" class="w-3.5 h-3.5 text-gold" stroke-width="1.5"></i>
+        <span class="hidden sm:inline">Consulta</span>
+        <span id="cart-badge" class="text-gold font-semibold">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Bleed Editorial Hero -->
+  <section id="inicio" class="relative min-h-[92vh] flex items-end pb-14 sm:pb-20 pt-28 overflow-hidden">
+    <!-- Clean full-bleed editorial photograph -->
+    <img
+      src="./assets/hero_altar_editorial.jpg"
+      alt="Mesa de lectura de tarot, velas y cuarzos - Magia Cósmica 33"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-[1.02]"
+    />
+    <!-- Multi-layered editorial vignette & burgundy ambient glow -->
+    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-obsidian/35"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/45 to-transparent"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-burgundy/25 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
+      <div class="max-w-3xl space-y-6">
+        <div class="flex items-center gap-3">
+          <span class="h-px w-8 bg-gold/60"></span>
+          <span class="text-[11px] uppercase tracking-[0.24em] text-goldLight">Zapala, Neuquén · Atención Online a todo el país</span>
+        </div>
+
+        <h1 class="editorial-title text-bone font-normal" style="font-size: clamp(2.75rem, 6.2vw, 5.4rem);">
+          Pedir, actuar y sostener.<br />
+          <span class="italic text-goldLight">Claridad sin filtro</span> para tu energía.
+        </h1>
+
+        <p class="text-sm sm:text-base text-mist max-w-xl leading-relaxed font-normal">
+          Tarot evolutivo, videncia, diagnóstico energético previo, alta magia ritual, Registros Akáshicos y tienda holística. Elegí tu lectura o ritual con criterio y coordiná directo por WhatsApp.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-5 pt-2">
+          <a href="#catalogo" class="inline-flex items-center gap-3 px-6 py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors">
+            <span>Explorar Catálogo</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" stroke-width="1.5"></i>
+          </a>
+          <a href="#guia" class="inline-flex items-center gap-2.5 py-3 text-xs uppercase tracking-[0.18em] text-bone border-b border-gold/40 hover:border-gold hover:text-goldLight transition-colors">
+            <i data-lucide="compass" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+            <span>No sé qué elegir</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Editorial hairline strip -->
+      <div class="mt-14 pt-6 border-t border-gold/15 grid grid-cols-2 sm:grid-cols-4 gap-6 text-xs">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Método</span>
+          <span class="text-bone/90">Diagnóstico previo al ritual</span>
+        </div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Modalidad</span>
+          <span class="text-bone/90">100% Online o Presencial</span>
+        </div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Tienda</span>
+          <span class="text-bone/90">Velas, roll-ons y sahumerios</span>
+        </div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Pagos</span>
+          <span class="text-bone/90">Transferencia directa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 2-Step Guided Selector -->
+  <section id="guia" class="py-20 sm:py-28 border-t border-gold/15 relative">
+    <div class="absolute top-0 right-0 w-80 h-80 bg-burgundy/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-4 reveal">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Orientación en 2 pasos</span>
+          <h2 class="editorial-title text-3xl sm:text-5xl text-bone">
+            ¿No sabés por dónde <span class="italic text-goldLight">empezar</span>?
+          </h2>
+          <p class="text-sm text-mist leading-relaxed">
+            Cada situación económica, afectiva o energética requiere un abordaje distinto. Respondé estas dos preguntas para saber exactamente qué pedir antes de escribirme.
+          </p>
+          <div class="pt-4 flex items-center gap-3 text-xs text-mist">
+            <span id="step-dot-1" class="w-6 h-6 flex items-center justify-center border border-gold text-gold">1</span>
+            <span class="h-px w-6 bg-gold/25"></span>
+            <span id="step-dot-2" class="w-6 h-6 flex items-center justify-center border border-gold/25 text-mist">2</span>
+            <span class="h-px w-6 bg-gold/25"></span>
+            <span id="step-dot-3" class="w-6 h-6 flex items-center justify-center border border-gold/25 text-mist">
+              <i data-lucide="check" class="w-3 h-3" stroke-width="1.5"></i>
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 hairline-card p-6 sm:p-8 reveal">
+          <!-- Step 1 -->
+          <div id="guide-step-1" class="space-y-5">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 01 · ¿Qué área querés ordenar hoy?</p>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <button onclick="setGuideArea('amor')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+                <div class="flex items-center justify-between mb-2">
+                  <i data-lucide="heart" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                </div>
+                <p class="font-serif text-xl text-bone">Amor y Vínculos</p>
+                <p class="text-xs text-mist mt-1">Dudas de pareja, intuición o terceros.</p>
+              </button>
+              <button onclick="setGuideArea('dinero')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+                <div class="flex items-center justify-between mb-2">
+                  <i data-lucide="coins" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                </div>
+                <p class="font-serif text-xl text-bone">Dinero, Trabajo y Ventas</p>
+                <p class="text-xs text-mist mt-1">Destrabar caminos, clientes o estabilidad.</p>
+              </button>
+              <button onclick="setGuideArea('energia')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+                <div class="flex items-center justify-between mb-2">
+                  <i data-lucide="shield" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                </div>
+                <p class="font-serif text-xl text-bone">Cansancio o Cargas</p>
+                <p class="text-xs text-mist mt-1">Vampiros energéticos, envidias o trabas.</p>
+              </button>
+              <button onclick="setGuideArea('proposito')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+                <div class="flex items-center justify-between mb-2">
+                  <i data-lucide="key-round" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                </div>
+                <p class="font-serif text-xl text-bone">Propósito y Formación</p>
+                <p class="text-xs text-mist mt-1">Registros Akáshicos o aprender Lenormand.</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div id="guide-step-2" class="hidden space-y-5">
+            <div class="flex items-center justify-between">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 02 · ¿Cómo preferís avanzar?</p>
+              <button onclick="resetGuide()" class="text-xs text-mist hover:text-gold underline">Volver</button>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <button onclick="setGuideDepth('rapido')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors">
+                <i data-lucide="zap" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
+                <p class="font-serif text-xl text-bone">Claridad rápida (Low Cost)</p>
+                <p class="text-xs text-mist mt-1">1 a 3 preguntas concretas o primer diagnóstico.</p>
+              </button>
+              <button onclick="setGuideDepth('profundo')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors">
+                <i data-lucide="flame" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
+                <p class="font-serif text-xl text-bone">Trabajo o Lectura Profunda</p>
+                <p class="text-xs text-mist mt-1">Sesión completa, ritual específico o formación.</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3 Result -->
+          <div id="guide-result" class="hidden space-y-5">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.2em] text-gold">Recomendación para vos</span>
+              <button onclick="resetGuide()" class="text-xs text-mist hover:text-gold underline">Elegir de nuevo</button>
+            </div>
+            <div class="p-5 border border-gold/30 bg-obsidian/70 space-y-3">
+              <h3 id="guide-rec-title" class="font-serif text-2xl sm:text-3xl text-bone"></h3>
+              <p id="guide-rec-desc" class="text-sm text-mist leading-relaxed"></p>
+              <div class="pt-3 flex flex-wrap items-center justify-between gap-4 border-t border-gold/15">
+                <span id="guide-rec-price" class="font-serif text-2xl text-goldLight"></span>
+                <button id="guide-rec-btn" class="inline-flex items-center gap-2 px-5 py-2.5 bg-gold text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:bg-goldLight transition-colors">
+                  <i data-lucide="plus" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <span>Sumar a mi consulta</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unified Catalog (Services + Rituals + Holistic Store) -->
+  <section id="catalogo" class="py-20 sm:py-28 bg-plum/45 border-t border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12 reveal">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Servicios &amp; Tienda Holística</span>
+          <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Catálogo Unificado</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="filter-tabs">
+          <button onclick="filterCatalog('all')" data-cat="all" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors">Todos</button>
+          <button onclick="filterCatalog('tarot')" data-cat="tarot" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Tarot</button>
+          <button onclick="filterCatalog('rituales')" data-cat="rituales" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Rituales</button>
+          <button onclick="filterCatalog('registros')" data-cat="registros" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Registros &amp; Cursos</button>
+          <button onclick="filterCatalog('tienda')" data-cat="tienda" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Tienda</button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Agostina (Asymmetric Editorial Spread) -->
+  <section id="sobre-mi" class="py-20 sm:py-28 border-t border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5 reveal">
+        <div class="relative overflow-hidden border border-gold/25 aspect-[4/5] max-w-sm mx-auto bg-plum">
+          <img
+            src="./assets/feed_1_DcKMcW4RG8Y.jpg"
+            alt="Agostina Diaz - Magia Cósmica 33"
+            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent"></div>
+        </div>
+      </div>
+      <div class="md:col-span-7 space-y-6 reveal">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Quién está detrás</span>
+        <h2 class="editorial-title text-3xl sm:text-5xl text-bone">
+          Soy <span class="font-script text-goldLight text-5xl sm:text-6xl font-normal px-1">Agostina Diaz</span>
+        </h2>
+        <p class="text-sm sm:text-base text-mist leading-relaxed">
+          Bruja, hechicera, tarotista y médium. Trabajo con <strong class="text-bone font-medium">Alta Magia Ritual, Brujería Ancestral, Herbolaria y Registros Akáshicos</strong> desde Zapala, Neuquén hacia todo el país.
+        </p>
+        <p class="text-sm sm:text-base text-mist leading-relaxed">
+          La magia acompaña el proceso, pero requiere coherencia entre lo que pedís y lo que sostenés. Antes de encender cualquier vela, hacemos una evaluación real para ir directo a lo que está trabando tu camino.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 border border-gold/15 bg-plum/50">
+            <i data-lucide="eye" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
+            <p class="font-serif text-xl text-bone">Lecturas sin filtro</p>
+            <p class="text-xs text-mist mt-1">Respuestas directas en tarot y videncia para decidir con claridad.</p>
+          </div>
+          <div class="p-4 border border-gold/15 bg-plum/50">
+            <i data-lucide="sparkles" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
+            <p class="font-serif text-xl text-bone">Diagnóstico previo</p>
+            <p class="text-xs text-mist mt-1">No todo problema necesita el mismo ritual; evaluamos primero.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategic FAQ Accordion -->
+  <section id="faq" class="py-20 sm:py-28 bg-plum/45 border-t border-gold/15">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="mb-12 reveal">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Antes de consultar</span>
+        <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Preguntas Frecuentes</h2>
+      </div>
+      <div class="divide-y divide-gold/15 border-y border-gold/15" id="faq-list">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 border-t border-gold/15 text-xs text-mist">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="font-serif text-xl text-bone">Magia Cósmica 33</p>
+        <p class="mt-1">Zapala, Neuquén · Atención Online y Envíos · +54 9 2942 600957</p>
+      </div>
+      <p class="text-[11px] uppercase tracking-[0.18em] text-gold/80">Propuesta Interactiva · Magia Cósmica 33</p>
+    </div>
+  </footer>
+
+  <!-- Subtle Floating Demo Badge (Desktop) -->
+  <div class="hidden md:flex fixed bottom-5 left-5 z-30 items-center gap-2 px-3.5 py-2 bg-plum/90 backdrop-blur-md border border-gold/25 text-[11px] tracking-[0.14em] uppercase text-mist">
+    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+    <span>Propuesta Interactiva · Magia Cósmica 33</span>
+  </div>
+
+  <!-- Mobile App-Style Floating Bottom Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-obsidian/90 backdrop-blur-lg border-t border-gold/20 px-4 py-2.5 flex items-center justify-around">
+    <a href="#guia" class="flex flex-col items-center gap-1 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
+      <i data-lucide="compass" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+      <span>Guía</span>
+    </a>
+    <a href="#catalogo" class="flex flex-col items-center gap-1 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
+      <i data-lucide="layout-grid" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+      <span>Catálogo</span>
+    </a>
+    <button onclick="toggleCart()" class="flex items-center gap-2 px-4 py-2 bg-gold text-obsidian text-[11px] uppercase tracking-[0.14em] font-semibold">
+      <i data-lucide="shopping-bag" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+      <span>Consulta (<span id="mobile-cart-badge">0</span>)</span>
+    </button>
+  </div>
+
+  <!-- Slide-over Drawer -->
+  <div id="cart-overlay" onclick="toggleCart()" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:max-w-md bg-plum border-l border-gold/25 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 sm:p-6 border-b border-gold/15 flex items-center justify-between">
+      <div>
+        <span class="text-[10px] uppercase tracking-[0.2em] text-gold block">Resumen directo</span>
+        <h3 class="font-serif text-2xl text-bone">Tu Consulta / Pedido</h3>
+      </div>
+      <button onclick="toggleCart()" class="w-9 h-9 border border-gold/25 text-mist hover:text-gold hover:border-gold flex items-center justify-center transition-colors" aria-label="Cerrar">
+        <i data-lucide="x" class="w-4 h-4" stroke-width="1.5"></i>
+      </button>
+    </div>
+
+    <div id="cart-items" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-3">
+      <!-- Items -->
+    </div>
+
+    <div class="p-5 sm:p-6 border-t border-gold/15 bg-obsidian/80 space-y-3.5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+          <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Tu nombre</label>
+          <input id="client-name" type="text" placeholder="Ej: Camila" class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Modalidad</label>
+          <select id="client-mode" class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold">
+            <option value="Online (WhatsApp / Videollamada)">Online</option>
+            <option value="Presencial (Zapala, Neuquén)">Zapala Presencial</option>
+            <option value="Envío Tienda Holística">Envío Tienda</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Detalle breve (opcional)</label>
+        <input id="client-note" type="text" placeholder="Ej: Quiero consultar por diagnóstico laboral..." class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
+      </div>
+      <div class="flex items-center justify-between pt-1">
+        <span class="text-xs uppercase tracking-[0.16em] text-mist">Total estimado</span>
+        <span id="cart-total" class="font-serif text-2xl text-goldLight">$0</span>
+      </div>
+      <button onclick="sendToWhatsApp()" class="w-full py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors flex items-center justify-center gap-2">
+        <i data-lucide="message-circle" class="w-4 h-4" stroke-width="1.5"></i>
+        <span>Enviar pedido por WhatsApp</span>
+      </button>
+      <p id="cart-msg" class="text-xs text-center text-goldLight hidden"></p>
+    </div>
+  </aside>
+
+  <script>
+    const WHATSAPP_NUMBER = '5492942600957';
+
+    // Strictly clean, text-free photography from fotos_limpias/
+    const CATALOG = [
+      {
+        id: 'tarot-low-cost',
+        cat: 'tarot',
+        badge: 'LOW COST',
+        title: 'Lectura Tarot Express (1 a 3 preguntas)',
+        desc: 'Para dudas puntuales de vínculos, trabajo o decisiones inmediatas. Respuesta clara por audio y foto.',
+        price: 8500,
+        img: './assets/feed_2_DTIq_sxkQC2.jpg'
+      },
+      {
+        id: 'tarot-completa',
+        cat: 'tarot',
+        badge: 'MÁS PEDIDA',
+        title: 'Sesión Completa Tarot + Videncia',
+        desc: 'Panorama integral de tu situación actual, energías disponibles y lectura directa sin filtro.',
+        price: 18000,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
+        id: 'diagnostico-previo',
+        cat: 'rituales',
+        badge: 'PASO PREVIO',
+        title: 'Diagnóstico Energético Previo al Ritual',
+        desc: 'Evaluación indispensable para identificar qué está bloqueando tu camino antes de trabajar.',
+        price: 10000,
+        img: './assets/feed_2_DTIq_sxkQC2.jpg'
+      },
+      {
+        id: 'ritual-abrecaminos',
+        cat: 'rituales',
+        badge: 'ALTA MAGIA',
+        title: 'Ritual Abrecaminos & Abundancia',
+        desc: 'Para destrabar trabajo, atraer clientes y ventas, recuperar dinero o estabilizar tu flujo económico.',
+        price: 35000,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
+        id: 'limpieza-energetica',
+        cat: 'rituales',
+        badge: 'PROTECCIÓN',
+        title: 'Limpieza & Corte de Lazos / Envidias',
+        desc: 'Corte de cargas densas, vampiros energéticos y recuperación de claridad mental.',
+        price: 32000,
+        img: './assets/tienda_holistica_velas.jpg'
+      },
+      {
+        id: 'registros-akashicos',
+        cat: 'registros',
+        badge: 'CANALIZACIÓN',
+        title: 'Lectura de Registros Akáshicos',
+        desc: 'Conexión con la memoria de tu alma para sanar patrones repetitivos y propósito.',
+        price: 22000,
+        img: './assets/feed_1_DcKMcW4RG8Y.jpg'
+      },
+      {
+        id: 'formacion-lenormand',
+        cat: 'registros',
+        badge: 'FORMACIÓN',
+        title: 'Formación Oráculo Lenormand + Guía',
+        desc: 'Aprendé a leer con método y criterio profesional. Incluye guía práctica para tarotistas.',
+        price: 45000,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
+        id: 'velas-ritualizadas',
+        cat: 'tienda',
+        badge: 'TIENDA HOLÍSTICA',
+        title: 'Velas Intencionadas & Sahumerios',
+        desc: 'Velas artesanales ritualizadas y sahumerios de herbolaria listos para tu altar o limpieza.',
+        price: 9500,
+        img: './assets/tienda_holistica_velas.jpg'
+      },
+      {
+        id: 'rollon-cristales',
+        cat: 'tienda',
+        badge: 'TIENDA HOLÍSTICA',
+        title: 'Kit Roll-on Esencial + Cuarzos',
+        desc: 'Aceites esenciales en roll-on para protección, calma o abundancia con cristales seleccionados.',
+        price: 14000,
+        img: './assets/tienda_holistica_velas.jpg'
+      }
+    ];
+
+    const GUIDE_MATRIX = {
+      amor: {
+        rapido: 'tarot-low-cost',
+        profundo: 'tarot-completa'
+      },
+      dinero: {
+        rapido: 'diagnostico-previo',
+        profundo: 'ritual-abrecaminos'
+      },
+      energia: {
+        rapido: 'diagnostico-previo',
+        profundo: 'limpieza-energetica'
+      },
+      proposito: {
+        rapido: 'registros-akashicos',
+        profundo: 'formacion-lenormand'
+      }
+    };
+
+    const FAQS = [
+      {
+        q: '¿Necesito hacer un diagnóstico previo antes de contratar un ritual o trabajo de alta magia?',
+        a: 'Sí. Cada situación tiene una energía y un objetivo diferente. El diagnóstico previo permite identificar qué está bloqueando realmente tu camino para no pedir sin dirección y trabajar sobre lo que necesitás transformar.'
+      },
+      {
+        q: '¿Cómo sé qué tipo de lectura de tarot o ritual necesito según mi situación?',
+        a: 'Podés usar la Guía en 2 Pasos de arriba según tu tema (amor, dinero, limpieza o propósito) o sumar la consulta que más te resuene y contarme brevemente tu caso al enviarla por WhatsApp.'
+      },
+      {
+        q: '¿Qué diferencia hay entre las lecturas Low Cost, una sesión completa y los Registros Akáshicos?',
+        a: 'La lectura Low Cost responde 1 a 3 preguntas puntuales; la Sesión Completa profundiza en todo tu panorama con Tarot y Videncia; y los Registros Akáshicos trabajan a nivel álmico sobre patrones y propósito.'
+      },
+      {
+        q: '¿Los rituales y lecturas funcionan a distancia si no vivo en Zapala / Neuquén?',
+        a: 'Totalmente. La energía no tiene distancia física: atiendo 100% online a todo el país y exterior por WhatsApp o videollamada, y realizo envíos de la Tienda Holística.'
+      },
+      {
+        q: '¿Cómo se coordina el turno, el pago (transferencia) y los envíos de la tienda holística?',
+        a: 'Agregás tu servicio o producto a "Consulta", tocás Enviar por WhatsApp y te llega el mensaje armado con tu elección. Coordinamos horario, abonás por transferencia y confirmamos tu turno o despacho.'
+      }
+    ];
+
+    let cart = [];
+    let currentCat = 'all';
+    let selectedArea = null;
+
+    function formatARS(n) {
+      return '$' + n.toLocaleString('es-AR');
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const items = currentCat === 'all' ? CATALOG : CATALOG.filter(i => i.cat === currentCat);
+      grid.innerHTML = items.map(item => `
+        <article class="hairline-card flex flex-col group">
+          <div class="relative h-52 overflow-hidden bg-obsidian">
+            <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-plum via-transparent to-transparent"></div>
+            <span class="absolute top-3.5 left-3.5 px-2.5 py-1 bg-obsidian/85 border border-gold/30 text-[10px] uppercase tracking-[0.18em] text-gold">${item.badge}</span>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-5">
+            <div>
+              <h3 class="font-serif text-2xl text-bone leading-snug">${item.title}</h3>
+              <p class="text-xs sm:text-sm text-mist mt-2 leading-relaxed">${item.desc}</p>
+            </div>
+            <div class="pt-4 border-t border-gold/15 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-mist block">Valor ref.</span>
+                <span class="font-serif text-2xl text-goldLight">${formatARS(item.price)}</span>
+              </div>
+              <button onclick="addToCart('${item.id}')" class="inline-flex items-center gap-1.5 px-4 py-2 border border-gold/40 text-gold hover:bg-gold hover:text-obsidian text-xs uppercase tracking-[0.14em] font-semibold transition-colors">
+                <i data-lucide="plus" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                <span>Agregar</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function filterCatalog(cat) {
+      currentCat = cat;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const active = btn.dataset.cat === cat;
+        btn.className = active
+          ? 'filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors'
+          : 'filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors';
+      });
+      renderCatalog();
+    }
+
+    // 2-Step Guided Selector
+    function setGuideArea(area) {
+      selectedArea = area;
+      document.getElementById('guide-step-1').classList.add('hidden');
+      document.getElementById('guide-step-2').classList.remove('hidden');
+      document.getElementById('step-dot-2').classList.replace('border-gold/25', 'border-gold');
+      document.getElementById('step-dot-2').classList.replace('text-mist', 'text-gold');
+    }
+
+    function setGuideDepth(depth) {
+      const itemId = GUIDE_MATRIX[selectedArea]?.[depth] || 'tarot-completa';
+      const item = CATALOG.find(i => i.id === itemId);
+      document.getElementById('guide-step-2').classList.add('hidden');
+      document.getElementById('guide-result').classList.remove('hidden');
+      document.getElementById('step-dot-3').classList.replace('border-gold/25', 'border-gold');
+      document.getElementById('step-dot-3').classList.replace('text-mist', 'text-gold');
+      document.getElementById('guide-rec-title').textContent = item.title;
+      document.getElementById('guide-rec-desc').textContent = item.desc;
+      document.getElementById('guide-rec-price').textContent = formatARS(item.price);
+      document.getElementById('guide-rec-btn').onclick = () => {
+        addToCart(item.id);
+        toggleCart(true);
+      };
+    }
+
+    function resetGuide() {
+      selectedArea = null;
+      document.getElementById('guide-step-1').classList.remove('hidden');
+      document.getElementById('guide-step-2').classList.add('hidden');
+      document.getElementById('guide-result').classList.add('hidden');
+      ['step-dot-2', 'step-dot-3'].forEach(id => {
+        const el = document.getElementById(id);
+        el.classList.replace('border-gold', 'border-gold/25');
+        el.classList.replace('text-gold', 'text-mist');
+      });
+    }
+
+    function addToCart(id) {
+      const found = CATALOG.find(i => i.id === id);
+      if (!found) return;
+      const existing = cart.find(c => c.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ ...found, qty: 1 });
+      updateCartUI();
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(c => c.id !== id);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      document.getElementById('cart-badge').textContent = count;
+      document.getElementById('mobile-cart-badge').textContent = count;
+      document.getElementById('cart-total').textContent = formatARS(total);
+
+      const container = document.getElementById('cart-items');
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14 text-mist space-y-3">
+            <i data-lucide="moon" class="w-7 h-7 text-gold/60 mx-auto" stroke-width="1.3"></i>
+            <p class="text-sm">Todavía no sumaste ningún servicio o producto.</p>
+            <p class="text-xs text-mist/70">Elegí del catálogo para armar tu consulta a WhatsApp.</p>
+          </div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="p-3.5 border border-gold/15 bg-obsidian/60 flex items-center justify-between gap-3">
+          <div>
+            <p class="text-sm font-medium text-bone">${item.title}</p>
+            <p class="text-xs text-goldLight mt-0.5">${item.qty} x ${formatARS(item.price)}</p>
+          </div>
+          <button onclick="removeFromCart('${item.id}')" class="text-xs text-mist hover:text-gold px-2 py-1">Quitar</button>
+        </div>
+      `).join('');
+    }
+
+    function toggleCart(forceOpen) {
+      const overlay = document.getElementById('cart-overlay');
+      const drawer = document.getElementById('cart-drawer');
+      const isOpen = !drawer.classList.contains('translate-x-full');
+      const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : !isOpen;
+      overlay.classList.toggle('hidden', !shouldOpen);
+      drawer.classList.toggle('translate-x-full', !shouldOpen);
+    }
+
+    function sendToWhatsApp() {
+      const msgEl = document.getElementById('cart-msg');
+      if (cart.length === 0) {
+        msgEl.textContent = 'Sumá al menos un servicio o producto antes de enviar.';
+        msgEl.classList.remove('hidden');
+        return;
+      }
+      msgEl.classList.add('hidden');
+      const name = document.getElementById('client-name').value.trim() || 'Hola Agostina';
+      const mode = document.getElementById('client-mode').value;
+      const note = document.getElementById('client-note').value.trim();
+      const lines = cart.map(i => `- ${i.qty}x ${i.title} (${formatARS(i.price * i.qty)})`).join('\n');
+      const total = formatARS(cart.reduce((s, i) => s + i.price * i.qty, 0));
+
+      const text = `*Nueva Consulta - Magia Cósmica 33*\n` +
+        `Nombre: ${name}\n` +
+        `Modalidad: ${mode}\n\n` +
+        `*Detalle seleccionado:*\n${lines}\n\n` +
+        `Total ref.: ${total}` +
+        (note ? `\nConsulta: ${note}` : '') +
+        `\n\n¿Me pasás disponibilidad y alias para transferir?`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    function renderFAQs() {
+      const list = document.getElementById('faq-list');
+      list.innerHTML = FAQS.map((f, idx) => `
+        <div class="faq-item" data-open="false" id="faq-item-${idx}">
+          <button onclick="toggleFaq(${idx})" class="w-full py-5 text-left flex items-center justify-between gap-4 hover:text-goldLight transition-colors">
+            <span class="font-serif text-xl sm:text-2xl text-bone">${f.q}</span>
+            <i data-lucide="plus" id="faq-icon-${idx}" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300" stroke-width="1.5"></i>
+          </button>
+          <div class="faq-content">
+            <div class="faq-inner">
+              <p class="pb-5 text-sm text-mist leading-relaxed">${f.a}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function toggleFaq(idx) {
+      const item = document.getElementById(`faq-item-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      const isOpen = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', isOpen ? 'false' : 'true');
+      icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(45deg)';
+    }
+
+    // Scroll reveal IntersectionObserver
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    renderCatalog();
+    updateCartUI();
+    renderFAQs();
+  </script>
+</body>
+</html>
