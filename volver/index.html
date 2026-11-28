@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLVER | Dolor y Recuperación — Electroacupuntura, Ozonoterapia y Quiropraxia en Salta</title>
+  <meta name="description" content="Clínica privada de recuperación real del dolor en Salta Capital (Bartolomé Mitre 2203). Protocolo 3 en 1: Electroacupuntura, Ozonoterapia y Quiropraxia para deportistas y adultos exigentes." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230B1218'/%3E%3Cpath d='M5 7L18.5 34H21.5L35 7H28.5L20 24.5L11.5 7H5Z' fill='%23FAFDFC'/%3E%3Cpath d='M15.5 7L20 16.5L24.5 7H21.2L20 9.6L18.8 7H15.5Z' fill='%2338BDF8'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#F2F5F4',
+            mist: '#E5ECEA',
+            porcelain: '#FAFDFC',
+            obsidian: '#0B1218',
+            obsidianCard: '#131D26',
+            ink: '#0E1920',
+            slateMuted: '#465862',
+            ozone: '#0D7A75',
+            ozoneDark: '#095E5A',
+            ozoneLight: '#D7ECEA',
+            volverCyan: '#38BDF8',
+            gold: '#C88728',
+            goldSoft: '#F6EBD8'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --surface-primary: #F2F5F4;
+      --surface-secondary: #E5ECEA;
+      --surface-card: #FAFDFC;
+      --surface-obsidian: #0B1218;
+      --ink-primary: #0E1920;
+      --ink-secondary: #465862;
+      --accent-ozone: #0D7A75;
+      --border-subtle: rgba(14, 25, 32, 0.10);
+      --border-dark: rgba(238, 243, 242, 0.12);
+    }
+
+    html, body {
+      background-color: var(--surface-primary);
+      color: var(--ink-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero-display {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.6rem, 5.4vw, 5.1rem);
+      letter-spacing: -0.03em;
+      line-height: 1.03;
+    }
+
+    .section-display {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2.05rem, 3.8vw, 3.35rem);
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+    }
+
+    .hairline-border {
+      border: 1px solid var(--border-subtle);
+    }
+
+    .hairline-dark {
+      border: 1px solid var(--border-dark);
+    }
+
+    .ambient-glow {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(13, 122, 117, 0.10), transparent 40%),
+        radial-gradient(circle at 88% 20%, rgba(56, 189, 248, 0.08), transparent 36%);
+    }
+
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #E5ECEA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #9BB0AE;
+      border-radius: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="ambient-glow selection:bg-ozone selection:text-porcelain pb-24 md:pb-0">
+
+  <!-- Cinematic Grain Overlay -->
+  <svg class="pointer-events-none fixed inset-0 z-50 h-full w-full opacity-[0.026]" aria-hidden="true">
+    <filter id="volver-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#volver-grain)" />
+  </svg>
+
+  <!-- Top Telemetry Bar -->
+  <div class="bg-obsidian text-[#EEF3F2] border-b border-[rgba(238,243,242,0.10)] text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 font-mono tracking-tight">
+        <span class="inline-block w-2 h-2 rounded-full bg-volverCyan"></span>
+        <span>MITRE 2203, SALTA · LUN A VIE 08 A 21 HS CORRIDO · SÁB 09 A 16 HS</span>
+      </div>
+      <div class="hidden md:flex items-center gap-5 text-[#B6C7C5] font-mono text-[11px]">
+        <span>PROTOCOLO 3 EN 1</span>
+        <span class="opacity-40">/</span>
+        <span>DEPORTE &amp; PRE-COMPETENCIA</span>
+        <span class="opacity-40">/</span>
+        <span>SEGUIMIENTO DIGITAL VOLVER</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Architectural Header with Official VOLVER Vector Mark -->
+  <header class="sticky top-0 z-30 bg-linen/85 backdrop-blur-md border-b border-[rgba(14,25,32,0.09)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-obsidian flex items-center justify-center border border-volverCyan/30 shrink-0 group-hover:border-volverCyan transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M5 7L18.5 34H21.5L35 7H28.5L20 24.5L11.5 7H5Z" fill="#FAFDFC"/>
+            <path d="M15.5 7L20 16.5L24.5 7H21.2L20 9.6L18.8 7H15.5Z" fill="#38BDF8"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-sans font-extrabold tracking-[0.14em] text-sm text-obsidian">VOLVER</span>
+            <span class="hidden sm:inline-block font-mono text-[10px] uppercase px-1.5 py-0.5 rounded bg-mist text-slateMuted">@acupuntura.salta</span>
+          </div>
+          <p class="text-[11px] text-slateMuted tracking-wide">Recuperación Real del Dolor</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slateMuted">
+        <a href="#triaje" class="hover:text-obsidian transition-colors">Evaluador Clínico</a>
+        <a href="#protocolos" class="hover:text-obsidian transition-colors">Protocolos y Valores</a>
+        <a href="#metodo" class="hover:text-obsidian transition-colors">Pasaporte 4+1 y Seguimiento</a>
+        <a href="#preguntas" class="hover:text-obsidian transition-colors">Preguntas</a>
+        <a href="#consultorio" class="hover:text-obsidian transition-colors">Mitre 2203</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <a href="#triaje" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-lg text-xs font-semibold tracking-wide text-obsidian hairline-border bg-porcelain hover:bg-mist transition-colors cursor-pointer min-h-[44px]">
+          <svg class="w-4 h-4 text-ozone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <span>¿Qué protocolo necesito?</span>
+        </a>
+        <button id="header-drawer-btn" type="button" onclick="openDrawer()" class="inline-flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-lg text-xs font-semibold tracking-wide bg-obsidian text-[#EEF3F2] hover:bg-ozone transition-colors cursor-pointer min-h-[44px]">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Reservar</span>
+          <span id="header-cart-badge" class="font-mono text-[11px] px-1.5 py-0.5 rounded bg-volverCyan/20 text-volverCyan">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: Asymmetric Editorial Bento Architecture -->
+  <section id="inicio" class="pt-8 pb-14 md:pt-12 md:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+
+        <!-- Left Editorial Column (7 cols) -->
+        <div class="lg:col-span-7 flex flex-col justify-between bg-porcelain hairline-border rounded-2xl p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+          <div class="space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-md bg-mist/80 hairline-border text-[11px] sm:text-xs font-mono text-obsidian">
+              <svg class="w-3.5 h-3.5 text-ozone shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>DEPORTISTAS PRE-COMPETENCIA · DOLOR AGUDO O CRÓNICO · ALTA EN 3 A 4 SESIONES</span>
+            </div>
+
+            <h1 class="hero-display text-obsidian">
+              Recuperación real para volver a entrenar, trabajar y vivir <span class="italic text-ozone font-normal">al 100%</span> sin dolor.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slateMuted max-w-2xl leading-relaxed">
+              Si ya probaste fisio convencional, masajes o antiinflamatorios sin resultados definitivos —o competís pronto en <strong class="text-obsidian font-semibold">CrossFit, Pesas, Pole, Fútbol o Artes Marciales</strong> y necesitás estar impecable—, atacamos el origen exacto del problema combinando <strong class="text-obsidian font-semibold">Electroacupuntura</strong>, <strong class="text-obsidian font-semibold">Ozonoterapia</strong> y <strong class="text-obsidian font-semibold">Quiropraxia</strong> con seguimiento clínico medible.
+            </p>
+          </div>
+
+          <div class="mt-9 pt-8 border-t border-[rgba(14,25,32,0.09)] flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="#triaje" class="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-ozone text-[#FAFDFC] font-semibold text-sm hover:bg-ozoneDark transition-all cursor-pointer min-h-[48px]">
+                <span>Evaluar mi caso en 3 clics</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#protocolos" class="inline-flex items-center justify-center gap-2.5 px-5 py-4 rounded-xl bg-linen hairline-border text-obsidian font-semibold text-sm hover:bg-mist transition-colors cursor-pointer min-h-[48px]">
+                <span>Ver Protocolo 3 en 1 y Valores</span>
+              </a>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <img src="./assets/real_gabriel_estudio.jpg" alt="Marcos Gabriel Chaya en consultorio VOLVER Salta" class="w-12 h-12 rounded-xl object-cover hairline-border shrink-0" />
+              <div class="text-xs leading-snug">
+                <p class="font-semibold text-obsidian">Marcos Gabriel Chaya</p>
+                <p class="text-slateMuted font-mono text-[11px]">Criterio clínico 1 a 1 · Salta</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Bento Stack (5 cols) -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+          <!-- Primary Real Clinical Photo -->
+          <div class="relative rounded-2xl overflow-hidden hairline-border min-h-[325px] lg:min-h-[350px] group bg-obsidian">
+            <img src="./assets/real_puncion_luz_natural.jpg" alt="Sesión real en consultorio VOLVER Salta" class="absolute inset-0 w-full h-full object-cover object-center opacity-90 group-hover:scale-[1.03] transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B1218] via-[#0B1218]/35 to-transparent"></div>
+
+            <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-[#0B1218]/80 backdrop-blur-md hairline-dark font-mono text-[11px] text-[#EEF3F2]">
+                SESIONES DE 60 A 100+ MIN
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-ozone/90 backdrop-blur-md font-mono text-[11px] text-[#FAFDFC]">
+                PASAPORTE 4+1 INCLUIDO
+              </span>
+            </div>
+
+            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-[#0B1218]/85 backdrop-blur-md hairline-dark text-[#EEF3F2]">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-volverCyan mb-1">Criterio Clínico Honesto</p>
+              <p class="text-xs sm:text-sm leading-snug text-[#EEF3F2]/95">
+                Si tu molestia es solo muscular o nerviosa, resolvemos con Electro + Quiro ($30.000). Si hay tendón, ligamento, cartílago o inflamación fuerte, aplicamos el Protocolo 3 en 1 ($50.000). A nadie le indicamos lo que no necesita.
+              </p>
+            </div>
+          </div>
+
+          <!-- Verified Reviews & High-Trust Bento -->
+          <div class="rounded-2xl bg-obsidian text-[#EEF3F2] p-6 flex flex-col justify-between hairline-dark">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="font-mono text-[11px] text-[#9BB0AE] uppercase tracking-wider">Reputación Clínica</p>
+                <div class="flex items-baseline gap-2 mt-1">
+                  <span class="font-serif text-3xl text-[#EEF3F2]">5.0</span>
+                  <div class="flex items-center gap-0.5 text-gold" aria-label="5 de 5 en Google Maps">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <span class="font-mono text-xs text-[#9BB0AE]">Google Maps</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-obsidianCard hairline-dark text-volverCyan">Historia Clínica Digital</span>
+            </div>
+
+            <blockquote class="mt-4 pt-4 border-t border-[rgba(238,243,242,0.10)] text-xs sm:text-sm text-[#D6E2E0] italic font-serif leading-relaxed">
+              "Mi neuralgia disminuyó un 95%. Mis dolencias de cuerpo ya no las tengo, me devolviste la normalidad que por muchos años no tenía."
+              <footer class="not-italic font-mono text-[11px] text-[#9BB0AE] mt-1.5">— @loreleyolarte · Paciente verificada en Salta</footer>
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Segment & Value Strip -->
+      <div class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-porcelain hairline-border rounded-xl p-4 flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-lg bg-ozoneLight text-ozone flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-sm font-semibold text-obsidian">Pre-Competencia</p>
+            <p class="text-xs text-slateMuted">CrossFit · Pesas · Pole · BJJ · Fútbol</p>
+          </div>
+        </div>
+        <div class="bg-porcelain hairline-border rounded-xl p-4 flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-lg bg-ozoneLight text-ozone flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-sm font-semibold text-obsidian">Alta en 3–4 Turnos</p>
+            <p class="text-xs text-slateMuted">1 vez/semana (2 en complejos)</p>
+          </div>
+        </div>
+        <div class="bg-porcelain hairline-border rounded-xl p-4 flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-lg bg-goldSoft text-gold flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-sm font-semibold text-obsidian">Pasaporte VOLVER</p>
+            <p class="text-xs text-slateMuted">Completás 4 y te regalamos 1 servicio</p>
+          </div>
+        </div>
+        <div class="bg-porcelain hairline-border rounded-xl p-4 flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-lg bg-mist text-obsidian flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div>
+            <p class="font-mono text-sm font-semibold text-obsidian">Consultorio &amp; Domicilio</p>
+            <p class="text-xs text-slateMuted">Mitre 2203 o atención a postrados</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOTOR 1: TISSUE-BASED CLINICAL TRIAGE ENGINE -->
+  <section id="triaje" class="py-16 md:py-22 border-t border-[rgba(14,25,32,0.09)] bg-mist/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-ozone font-semibold">Orientador Clínico por Tipo de Tejido</span>
+        <h2 class="section-display text-obsidian mt-2">
+          Elegí el protocolo exacto según <span class="italic font-normal text-ozone">qué tejido está afectado</span>.
+        </h2>
+        <p class="text-slateMuted mt-3 text-sm sm:text-base">
+          Aplicamos el mismo criterio que usamos en camilla: diferenciamos sobrecarga muscular/nerviosa de lesiones estructurales (tendón, ligamento, cartílago o inflamación crónica) para recomendarte solo lo que tu cuerpo necesita.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+        <!-- Steps Selector (7 cols) -->
+        <div class="lg:col-span-7 bg-porcelain hairline-border rounded-2xl p-6 sm:p-8 space-y-8">
+          <!-- Step 1 -->
+          <div>
+            <div class="flex items-center justify-between mb-3.5">
+              <label class="font-mono text-xs uppercase tracking-wider text-obsidian font-semibold">Paso 01 · ¿Cuál es tu perfil o zona principal?</label>
+              <span class="font-mono text-[11px] text-ozone">1 de 3</span>
+            </div>
+            <div id="triage-zones" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="pt-6 border-t border-[rgba(14,25,32,0.08)]">
+            <label class="block font-mono text-xs uppercase tracking-wider text-obsidian font-semibold mb-3.5">Paso 02 · ¿Qué tipo de molestia o estructura sentís?</label>
+            <div id="triage-tissue" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="pt-6 border-t border-[rgba(14,25,32,0.08)]">
+            <label class="block font-mono text-xs uppercase tracking-wider text-obsidian font-semibold mb-3.5">Paso 03 · Antigüedad o contexto actual</label>
+            <div id="triage-context" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          </div>
+        </div>
+
+        <!-- Live Clinical Recommendation Output (5 cols) -->
+        <div class="lg:col-span-5 bg-obsidian text-[#EEF3F2] rounded-2xl p-6 sm:p-8 hairline-dark lg:sticky lg:top-24">
+          <div class="flex items-center justify-between gap-2 pb-4 border-b border-[rgba(238,243,242,0.12)]">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-volverCyan"></span>
+              <span class="font-mono text-xs uppercase tracking-wider text-[#9BB0AE]">Indicación Sugerida</span>
+            </div>
+            <span id="triage-match-badge" class="font-mono text-[11px] px-2.5 py-0.5 rounded bg-obsidianCard text-volverCyan">Criterio VOLVER</span>
+          </div>
+
+          <div class="mt-5 space-y-5">
+            <div>
+              <p id="triage-rec-category" class="font-mono text-[11px] uppercase tracking-wider text-gold"></p>
+              <h3 id="triage-rec-title" class="font-serif text-2xl sm:text-3xl text-[#EEF3F2] mt-1 leading-snug"></h3>
+            </div>
+
+            <p id="triage-rec-why" class="text-sm text-[#C7D6D4] leading-relaxed"></p>
+
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div class="rounded-xl bg-obsidianCard p-3.5 hairline-dark">
+                <span class="block font-mono text-[10px] uppercase text-[#9BB0AE]">Duración en Camilla</span>
+                <span id="triage-rec-duration" class="font-mono text-xs sm:text-sm font-semibold text-volverCyan mt-1 block"></span>
+              </div>
+              <div class="rounded-xl bg-obsidianCard p-3.5 hairline-dark">
+                <span class="block font-mono text-[10px] uppercase text-[#9BB0AE]">Valor del Protocolo</span>
+                <span id="triage-rec-price" class="font-mono text-base sm:text-lg font-semibold text-[#EEF3F2] mt-0.5 block"></span>
+              </div>
+            </div>
+
+            <div class="rounded-xl bg-obsidianCard/80 p-3.5 hairline-dark text-xs text-[#B8C9C7] flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span id="triage-rec-note"></span>
+            </div>
+
+            <button id="triage-apply-btn" type="button" onclick="applyTriageRecommendation()" class="w-full py-4 px-5 rounded-xl bg-ozone hover:bg-ozoneDark text-[#FAFDFC] font-semibold text-sm flex items-center justify-center gap-2.5 transition-colors cursor-pointer min-h-[48px]">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>Seleccionar y coordinar horario</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOTOR 2: OFFICIAL 3 PROTOCOLS + WEB-EXCLUSIVE PATHOLOGY PROGRAMS -->
+  <section id="protocolos" class="py-16 md:py-24 border-t border-[rgba(14,25,32,0.09)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Part A: The 3 Core Clinic Protocols -->
+      <div class="max-w-3xl mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-ozone font-semibold">Catálogo Principal de Consultorio</span>
+        <h2 class="section-display text-obsidian mt-2">
+          Nuestros 3 protocolos base en <span class="italic font-normal text-ozone">Bartolomé Mitre 2203</span>.
+        </h2>
+        <p class="text-slateMuted mt-2.5 text-sm sm:text-base">
+          Abonás sesión por sesión sin atarte a paquetes forzosos. Cada visita suma automáticamente en tu <strong class="text-obsidian">Pasaporte VOLVER (4 sesiones = 1 servicio de regalo)</strong>. Reserva con seña de <span class="font-mono font-semibold text-obsidian">$20.000 ARS</span>.
+        </p>
+      </div>
+
+      <div id="core-catalog-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16 items-stretch">
+        <!-- Rendered from CORE_PROTOCOLS -->
+      </div>
+
+      <!-- Part B: Web-Exclusive Specific Programs (Head/Migraines, Multi-Zone Ozone, Pre-Comp, Home Care) -->
+      <div class="pt-14 border-t border-[rgba(14,25,32,0.09)]">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-gold font-semibold">Programas Especiales · Exclusivos por Web</span>
+            <h3 class="font-serif text-2xl sm:text-4xl text-obsidian mt-1.5 tracking-tight">
+              Abordajes específicos por patología, deporte o domicilio.
+            </h3>
+            <p class="text-slateMuted mt-2 text-sm">
+              Opciones diseñadas para cuadros localizados (como migrañas donde solo requerís Electroacupuntura sin quiropraxia, ciclos multi-zona de Ozonoterapia, puesta a punto pre-torneo o rehabilitación de adultos mayores en domicilio).
+            </p>
+          </div>
+
+          <div id="special-filters" class="flex items-center gap-2 overflow-x-auto pb-1"></div>
+        </div>
+
+        <div id="special-catalog-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Rendered from WEB_SPECIALS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE VOLVER ECOSYSTEM: PANEL CLÍNICO + PASAPORTE 4+1 + SEMÁFORO DÍA 3 -->
+  <section id="metodo" class="py-16 md:py-24 bg-obsidian text-[#EEF3F2] border-t border-[rgba(238,243,242,0.10)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Clinical Tracking & Follow-up Timeline -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="font-mono text-xs uppercase tracking-widest text-volverCyan">Tecnología de Seguimiento Propia · Panel Clínico VOLVER</span>
+          <h2 class="section-display text-[#EEF3F2]">
+            No solo te atendemos en camilla: <span class="italic font-normal text-volverCyan">medimos tu evolución</span> hasta el alta.
+          </h2>
+          <p class="text-sm sm:text-base text-[#B8C9C7] leading-relaxed">
+            Llevamos tu historia clínica digital sesión a sesión para que veas cambios objetivos en tu movilidad y dolor, acompañándote después de cada turno para no dejar nada al azar.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="p-5 rounded-2xl bg-obsidianCard hairline-dark flex items-start gap-4">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-volverCyan/15 text-volverCyan shrink-0 mt-0.5">EN SESIÓN</span>
+              <div>
+                <h3 class="font-semibold text-[#EEF3F2] text-sm sm:text-base">Prueba Testigo Inicial vs. Salida + Escala EVA (0–10)</h3>
+                <p class="text-xs sm:text-sm text-[#B8C9C7] mt-1 leading-relaxed">Registramos tu dolor al ingresar, tus estudios médicos/RMN, mapa corporal y el movimiento exacto que te limita para compararlo lado a lado al bajar de la camilla.</p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-obsidianCard hairline-dark flex items-start gap-4">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-ozone/30 text-[#6CE5DA] shrink-0 mt-0.5">DÍA 0</span>
+              <div>
+                <h3 class="font-semibold text-[#EEF3F2] text-sm sm:text-base">Pautas Personalizadas + Protocolo Cero Antiinflamatorios</h3>
+                <p class="text-xs sm:text-sm text-[#B8C9C7] mt-1 leading-relaxed">Al salir recibís por WhatsApp todas las recomendaciones habladas en consulta y tu Pasaporte actualizado. Evitamos ibuprofeno o diclofenac porque la terapia activa una inflamación controlada natural que repara el tejido.</p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-obsidianCard hairline-dark flex items-start gap-4">
+              <span class="font-mono text-xs font-bold px-2.5 py-1 rounded bg-gold/20 text-[#F5BE6B] shrink-0 mt-0.5">DÍA 3</span>
+              <div>
+                <h3 class="font-semibold text-[#EEF3F2] text-sm sm:text-base">Semáforo del Dolor a las 72 Horas</h3>
+                <p class="text-xs sm:text-sm text-[#B8C9C7] mt-1 leading-relaxed">Evaluamos cómo asentó la sesión a los 3 días para decidir con criterio si agendar la siguiente visita (1 vez por semana habitual; 2 por semana solo en cuadros muy agudos) o esperar más tiempo. La mayoría recibe el alta en 3 a 4 sesiones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Visual Interactive Pasaporte VOLVER (4+1 Card) -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-gradient-to-br from-[#131D26] to-[#0B1218] p-6 sm:p-8 border border-volverCyan/25 shadow-2xl space-y-6">
+            <div class="flex items-center justify-between border-b border-[rgba(238,243,242,0.10)] pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-obsidian border border-volverCyan/40 flex items-center justify-center">
+                  <svg class="w-4 h-4" viewBox="0 0 40 40" fill="none"><path d="M5 7L18.5 34H21.5L35 7H28.5L20 24.5L11.5 7H5Z" fill="#FAFDFC"/><path d="M15.5 7L20 16.5L24.5 7H21.2L20 9.6L18.8 7H15.5Z" fill="#38BDF8"/></svg>
+                </div>
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-widest text-volverCyan">Beneficio Automático</p>
+                  <h3 class="font-serif text-xl text-[#EEF3F2]">Pasaporte VOLVER</h3>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-gold/20 text-[#F5BE6B]">4 + 1 DE REGALO</span>
+            </div>
+
+            <p class="text-xs sm:text-sm text-[#C7D6D4] leading-relaxed">
+              No te obligamos a pagar paquetes cerrados por adelantado. Abonás sesión a sesión y tu Pasaporte digital se actualiza solo: <strong class="text-[#EEF3F2]">al completar 4 sesiones, te regalamos 1 servicio adicional</strong>.
+            </p>
+
+            <!-- 4 Stamps + 1 Reward Visual Grid -->
+            <div class="grid grid-cols-5 gap-2 text-center">
+              <div class="p-3 rounded-xl bg-volverCyan/15 border border-volverCyan/40 flex flex-col items-center justify-center">
+                <span class="font-mono text-[10px] text-volverCyan">S1</span>
+                <svg class="w-4 h-4 text-volverCyan mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="p-3 rounded-xl bg-volverCyan/15 border border-volverCyan/40 flex flex-col items-center justify-center">
+                <span class="font-mono text-[10px] text-volverCyan">S2</span>
+                <svg class="w-4 h-4 text-volverCyan mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="p-3 rounded-xl bg-volverCyan/15 border border-volverCyan/40 flex flex-col items-center justify-center">
+                <span class="font-mono text-[10px] text-volverCyan">S3</span>
+                <svg class="w-4 h-4 text-volverCyan mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="p-3 rounded-xl bg-volverCyan/15 border border-volverCyan/40 flex flex-col items-center justify-center">
+                <span class="font-mono text-[10px] text-volverCyan">S4</span>
+                <svg class="w-4 h-4 text-volverCyan mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="p-3 rounded-xl bg-gold/20 border border-gold text-[#F5BE6B] flex flex-col items-center justify-center">
+                <span class="font-mono text-[10px] font-bold">PREMIO</span>
+                <svg class="w-4 h-4 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/></svg>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-[#0B1218]/90 hairline-dark space-y-2 text-xs text-[#B8C9C7]">
+              <p class="font-mono text-[11px] uppercase text-[#F5BE6B]">¿Qué podés elegir de regalo al completar las 4?</p>
+              <p>Una aplicación de <strong class="text-[#EEF3F2]">Ozonoterapia</strong>, <strong class="text-[#EEF3F2]">Quiropraxia</strong> o <strong class="text-[#EEF3F2]">Electroacupuntura</strong> según lo que mejor le funcionó a tu cuerpo o alguna terapia que todavía no hayas probado.</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <img src="./assets/real_equipo_electro_kwd808.jpg" alt="Equipo real de Electroacupuntura en VOLVER" class="h-28 w-full object-cover rounded-xl hairline-dark" />
+              <img src="./assets/editorial_deportiva_recuperacion.jpg" alt="Recuperación deportiva pre-competencia en Salta" class="h-28 w-full object-cover rounded-xl hairline-dark" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ESTRATÉGICA CON REGLAS REALES -->
+  <section id="preguntas" class="py-16 md:py-24 border-t border-[rgba(14,25,32,0.09)]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-ozone font-semibold">Información Clara Antes de Agendar</span>
+        <h2 class="section-display text-obsidian mt-2">
+          Preguntas frecuentes sobre sesiones, <span class="italic font-normal text-ozone">seña y tratamientos</span>.
+        </h2>
+      </div>
+
+      <div id="faq-list" class="space-y-3.5"></div>
+    </div>
+  </section>
+
+  <!-- CONSULTORIO MITRE 2203 & RESERVA DIRECTA -->
+  <section id="consultorio" class="py-14 md:py-20 border-t border-[rgba(14,25,32,0.09)] bg-mist/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-porcelain hairline-border rounded-2xl p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="font-mono text-xs uppercase tracking-widest text-ozone font-semibold">Ubicación y Horarios de Atención</span>
+          <h2 class="section-display text-obsidian">
+            Consultorio privado en <span class="italic font-normal text-ozone">Bartolomé Mitre 2203</span> y atención domiciliaria.
+          </h2>
+          <p class="text-slateMuted text-sm sm:text-base leading-relaxed">
+            Cada bloque horario (60 min en sesiones individuales y ~1 h 40 m en el Protocolo Completo 3 en 1) se reserva exclusivamente para vos. Al confirmar tu seña te enviamos un <strong class="text-obsidian">Evento Oficial de WhatsApp Business</strong> con ficha, ubicación y recordatorio automático 1 hora antes.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-linen hairline-border">
+              <p class="font-mono text-[11px] uppercase text-slateMuted">Dirección Consultorio</p>
+              <p class="font-semibold text-obsidian mt-1">Bartolomé Mitre 2203</p>
+              <p class="text-xs text-slateMuted mt-0.5">CP A4400 · Salta Capital (+ Domicilios)</p>
+            </div>
+            <div class="p-4 rounded-xl bg-linen hairline-border">
+              <p class="font-mono text-[11px] uppercase text-slateMuted">Horario Corrido</p>
+              <p class="font-semibold text-obsidian mt-1">Lun a Vie: 08:00 a 21:00 hs</p>
+              <p class="text-xs text-slateMuted mt-0.5">Sábados: 09:00 a 16:00 hs</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-obsidian text-[#EEF3F2] rounded-2xl p-6 sm:p-8 hairline-dark space-y-5">
+          <div>
+            <span class="font-mono text-[11px] uppercase tracking-wider text-volverCyan">Reserva Garantizada</span>
+            <h3 class="font-serif text-2xl text-[#EEF3F2] mt-1">Bloqueá tu turno con seña de $20.000 ARS</h3>
+            <p class="text-xs sm:text-sm text-[#B8C9C7] mt-2 leading-relaxed">
+              Seleccioná tu protocolo en el Concierge, copiá el alias <span class="font-mono text-volverCyan">gabrielchaya.galicia</span> y enviá tu solicitud con el comprobante por WhatsApp.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <button type="button" onclick="openDrawer()" class="w-full py-3.5 px-5 rounded-xl bg-ozone hover:bg-ozoneDark text-[#FAFDFC] font-semibold text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer min-h-[48px]">
+              <span>Abrir Reserva y Copiar Alias</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Bartolome+Mitre+2203+Salta+Argentina" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-obsidianCard hover:bg-[#1B2A36] hairline-dark text-[#EEF3F2] font-semibold text-xs font-mono flex items-center justify-center gap-2 transition-colors min-h-[44px]">
+              <svg class="w-4 h-4 text-volverCyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              <span>VER MITRE 2203 EN GOOGLE MAPS</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-obsidian text-[#9BB0AE] border-t border-[rgba(238,243,242,0.10)] py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-obsidianCard hairline-dark flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" viewBox="0 0 40 40" fill="none"><path d="M5 7L18.5 34H21.5L35 7H28.5L20 24.5L11.5 7H5Z" fill="#FAFDFC"/><path d="M15.5 7L20 16.5L24.5 7H21.2L20 9.6L18.8 7H15.5Z" fill="#38BDF8"/></svg>
+        </div>
+        <div>
+          <p class="font-sans font-bold tracking-[0.14em] text-[#EEF3F2]">VOLVER | DOLOR Y RECUPERACIÓN</p>
+          <p class="mt-0.5">Marcos Gabriel Chaya · Bartolomé Mitre 2203, Salta · <a href="https://www.instagram.com/acupuntura.salta/" target="_blank" rel="noopener noreferrer" class="text-volverCyan hover:underline">@acupuntura.salta</a></p>
+        </div>
+      </div>
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-obsidianCard hairline-dark font-mono text-[11px] text-[#D6E2E0]">
+        <span class="w-1.5 h-1.5 rounded-full bg-volverCyan"></span>
+        <span>Propuesta Interactiva · VOLVER | Dolor y Recuperación</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Desktop Floating Demo Pill -->
+  <div class="hidden xl:flex fixed bottom-4 left-4 z-20 items-center gap-2 px-3 py-1.5 rounded-md bg-obsidian/85 backdrop-blur-md hairline-dark text-[10px] font-mono text-[#EEF3F2]/90 pointer-events-none">
+    <span class="w-1.5 h-1.5 rounded-full bg-volverCyan"></span>
+    <span>Propuesta Interactiva · VOLVER</span>
+  </div>
+
+  <!-- MOBILE-FIRST FLOATING APP BAR -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-porcelain/92 backdrop-blur-lg border-t border-[rgba(14,25,32,0.12)] px-3 py-2.5">
+    <div class="grid grid-cols-12 gap-2 items-center max-w-md mx-auto">
+      <a href="#triaje" class="col-span-3 flex flex-col items-center justify-center py-1.5 rounded-lg text-obsidian hover:bg-mist transition-colors min-h-[46px]">
+        <svg class="w-4 h-4 text-ozone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        <span class="text-[11px] font-medium mt-0.5">Triaje</span>
+      </a>
+      <a href="#protocolos" class="col-span-3 flex flex-col items-center justify-center py-1.5 rounded-lg text-obsidian hover:bg-mist transition-colors min-h-[46px]">
+        <svg class="w-4 h-4 text-obsidian" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span class="text-[11px] font-medium mt-0.5">Valores</span>
+      </a>
+      <button type="button" onclick="openDrawer()" class="col-span-6 flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-obsidian text-[#EEF3F2] font-semibold text-xs min-h-[46px] cursor-pointer">
+        <span class="flex items-center gap-1.5">
+          <span>Reservar</span>
+          <span id="mobile-cart-badge" class="font-mono text-[11px] px-1.5 py-0.5 rounded bg-ozone text-[#FAFDFC]">0</span>
+        </span>
+        <span id="mobile-cart-total" class="font-mono text-xs text-volverCyan">$0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER CONCIERGE DRAWER WITH $20.000 DEPOSIT & ALIAS COPY -->
+  <div id="drawer-backdrop" onclick="closeDrawer()" class="fixed inset-0 z-40 bg-[#0B1218]/60 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+  <aside id="concierge-drawer" aria-label="Reserva de Turno VOLVER" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-porcelain shadow-2xl border-l border-[rgba(14,25,32,0.12)] translate-x-full transition-transform duration-300 ease-out flex flex-col">
+    <!-- Drawer Header -->
+    <div class="bg-obsidian text-[#EEF3F2] px-6 py-5 flex items-center justify-between border-b border-[rgba(238,243,242,0.10)]">
+      <div>
+        <span class="font-mono text-[10px] uppercase tracking-widest text-volverCyan">Reserva Oficial · Evento WhatsApp</span>
+        <h3 class="font-serif text-xl text-[#EEF3F2] mt-0.5">Coordinar Turno con Gabriel</h3>
+      </div>
+      <button type="button" onclick="closeDrawer()" aria-label="Cerrar panel" class="w-10 h-10 rounded-lg bg-obsidianCard hairline-dark flex items-center justify-center text-[#EEF3F2] hover:bg-ozone transition-colors cursor-pointer">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Drawer Body -->
+    <div class="flex-1 overflow-y-auto p-6 space-y-5">
+      <!-- Selected Protocol(s) -->
+      <div>
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="font-mono text-xs uppercase tracking-wider text-obsidian font-semibold">Protocolo Elegido</span>
+          <button type="button" onclick="clearCart()" id="clear-cart-btn" class="text-xs text-slateMuted hover:text-obsidian underline cursor-pointer hidden">Cambiar / Vaciar</button>
+        </div>
+        <div id="drawer-items" class="space-y-2.5"></div>
+      </div>
+
+      <!-- Deposit Policy & 1-Click Alias Copy Box -->
+      <div class="rounded-xl bg-obsidian text-[#EEF3F2] p-4 space-y-3 hairline-dark">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-gold font-semibold">Seña Obligatoria para Reservar</span>
+          <span class="font-mono text-sm font-bold text-[#EEF3F2]">$20.000 ARS</span>
+        </div>
+        <p class="text-xs text-[#B8C9C7] leading-relaxed">
+          Transferí la seña y adjuntá el comprobante al abrir WhatsApp. Te creamos el <strong class="text-[#EEF3F2]">Evento Oficial de WhatsApp</strong> con recordatorio 1 h antes.
+        </p>
+        <div class="p-3 rounded-lg bg-obsidianCard hairline-dark flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <p class="font-mono text-xs font-bold text-volverCyan truncate" id="alias-text">gabrielchaya.galicia</p>
+            <p class="text-[11px] text-[#9BB0AE]">Titular: Marcos Gabriel Chaya · Banco Galicia</p>
+          </div>
+          <button type="button" id="copy-alias-btn" onclick="copyAlias()" class="shrink-0 px-3 py-2 rounded-lg bg-ozone hover:bg-ozoneDark text-[#FAFDFC] font-mono text-[11px] font-semibold transition-colors cursor-pointer min-h-[38px]">
+            Copiar Alias
+          </button>
+        </div>
+      </div>
+
+      <!-- Schedule & Patient Inputs -->
+      <div class="pt-4 border-t border-[rgba(14,25,32,0.09)] space-y-3.5">
+        <div>
+          <label for="patient-modality" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian font-semibold mb-1.5">Lugar de Atención</label>
+          <select id="patient-modality" onchange="updateWhatsappPreview()" class="w-full px-3.5 py-3 rounded-xl bg-linen hairline-border text-sm text-obsidian focus:outline-none focus:border-ozone min-h-[44px]">
+            <option value="Consultorio Bartolomé Mitre 2203 (Salta)">Consultorio Bartolomé Mitre 2203 (Salta)</option>
+            <option value="Pre-Competencia Deportiva en Consultorio (Mitre 2203)">Pre-Competencia Deportiva en Consultorio (Mitre 2203)</option>
+            <option value="Atención a Domicilio (Adulto mayor / Movilidad reducida)">Atención a Domicilio (Adulto mayor / Movilidad reducida)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="patient-day" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian font-semibold mb-1.5">Día Preferido</label>
+            <select id="patient-day" onchange="updateWhatsappPreview()" class="w-full px-3 py-3 rounded-xl bg-linen hairline-border text-sm text-obsidian focus:outline-none focus:border-ozone min-h-[44px]">
+              <option value="Próximo turno disponible">Próximo turno disponible</option>
+              <option value="Lunes o Martes">Lunes o Martes</option>
+              <option value="Miércoles o Jueves">Miércoles o Jueves</option>
+              <option value="Viernes">Viernes</option>
+              <option value="Sábado (09:00 a 16:00)">Sábado (09:00 a 16:00)</option>
+            </select>
+          </div>
+          <div>
+            <label for="patient-slot" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian font-semibold mb-1.5">Franja Horaria</label>
+            <select id="patient-slot" onchange="updateWhatsappPreview()" class="w-full px-3 py-3 rounded-xl bg-linen hairline-border text-sm text-obsidian focus:outline-none focus:border-ozone min-h-[44px]">
+              <option value="Mañana (08:00 a 12:30)">Mañana (08:00 a 12:30)</option>
+              <option value="Mediodía / Siesta (12:30 a 17:00)">Mediodía / Siesta (12:30 a 17:00)</option>
+              <option value="Tarde / Noche (17:00 a 21:00)">Tarde / Noche (17:00 a 21:00)</option>
+              <option value="Sábado (09:00 a 16:00)">Sábado (09:00 a 16:00)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="patient-name" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian font-semibold mb-1.5">Tu Nombre y Apellido</label>
+          <input id="patient-name" type="text" placeholder="Ej. Sofía Alvarado" oninput="updateWhatsappPreview()" class="w-full px-3.5 py-3 rounded-xl bg-linen hairline-border text-sm text-obsidian placeholder:text-slateMuted/60 focus:outline-none focus:border-ozone min-h-[44px]" />
+        </div>
+
+        <div>
+          <label for="patient-notes" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian font-semibold mb-1.5">Deporte / Zona de Dolor (Opcional)</label>
+          <textarea id="patient-notes" rows="2" placeholder="Ej. Hago CrossFit, molestia en hombro hace 2 semanas / Barrio si es a domicilio..." oninput="updateWhatsappPreview()" class="w-full px-3.5 py-2.5 rounded-xl bg-linen hairline-border text-sm text-obsidian placeholder:text-slateMuted/60 focus:outline-none focus:border-ozone"></textarea>
+        </div>
+      </div>
+
+      <!-- Live WhatsApp Preview -->
+      <div class="rounded-xl bg-mist/70 hairline-border p-3.5">
+        <span class="block font-mono text-[10px] uppercase tracking-wider text-slateMuted mb-1.5">Mensaje listo para enviar (+ comprobante de seña)</span>
+        <pre id="whatsapp-preview" class="font-mono text-[11px] text-obsidian whitespace-pre-wrap leading-relaxed"></pre>
+      </div>
+    </div>
+
+    <!-- Drawer Footer Breakdown -->
+    <div class="p-5 bg-linen border-t border-[rgba(14,25,32,0.10)] space-y-2.5">
+      <div class="flex items-center justify-between text-xs text-slateMuted">
+        <span>Total del protocolo seleccionado</span>
+        <span id="drawer-total" class="font-mono font-bold text-obsidian text-sm">$0 ARS</span>
+      </div>
+      <div class="flex items-center justify-between text-xs">
+        <span class="font-semibold text-ozone">Seña hoy para confirmar turno</span>
+        <span class="font-mono font-bold text-ozone text-sm">$20.000 ARS</span>
+      </div>
+      <div class="flex items-center justify-between text-[11px] text-slateMuted pb-1">
+        <span>Saldo restante el día de la sesión</span>
+        <span id="drawer-balance" class="font-mono font-medium text-obsidian">$0 ARS</span>
+      </div>
+
+      <a id="whatsapp-submit-link" href="https://wa.me/5493876562717" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-5 rounded-xl bg-ozone hover:bg-ozoneDark text-[#FAFDFC] font-semibold text-sm flex items-center justify-center gap-2.5 transition-colors cursor-pointer min-h-[48px]">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>Confirmar y Enviar Comprobante</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- DATA & INTERACTIVE LOGIC -->
+  <script>
+    const WHATSAPP_PHONE = '5493876562717';
+    const DEPOSIT_ARS = 20000;
+
+    // 1) Official 3 WhatsApp Business Catalog Services (Exact Prices, Durations & Descriptions)
+    const CORE_PROTOCOLS = [
+      {
+        id: 'protocolo-3en1',
+        name: 'Protocolo Completo 3 en 1 (Más Efectivo)',
+        category: 'Protocolo Principal',
+        badge: 'El Más Elegido · Dolor Agudo o Crónico',
+        featured: true,
+        duration: '100 a 120 min (1 h 40 m aprox.)',
+        price: 50000,
+        priceNote: null,
+        image: './assets/real_puncion_luz_natural.jpg',
+        summary: 'Combinamos las 3 terapias en una misma sesión para atacar el dolor desde todos los frentes y ahorrar sesiones:',
+        pillars: [
+          'Electroacupuntura: bloquea la señal de dolor y libera la tensión nerviosa y muscular.',
+          'Ozonoterapia: desinflama en profundidad y oxigena tendón, ligamento, cartílago o cápsula.',
+          'Quiropraxia (incluida): acomoda la estructura y libera bloqueos articulares.'
+        ],
+        note: 'Ideal si tenés inflamación fuerte, dolor de meses, pinzamientos o si ya probaste fisio, masajes o medicación sin resultados definitivos.'
+      },
+      {
+        id: 'electro-quiro',
+        name: 'Electro Acupuntura + Quiropraxia',
+        category: 'Músculo y Nervio',
+        badge: 'Contracturas y Preventivo',
+        featured: false,
+        duration: '60 min (1 hora)',
+        price: 30000,
+        priceNote: null,
+        image: './assets/real_equipo_electro_kwd808.jpg',
+        summary: 'Ideal para contracturas, sobrecarga muscular deportiva o laboral, rigidez articular y mantenimiento preventivo.',
+        pillars: [
+          'Estimulación eléctrica profunda para relajar el músculo y calmar el nervio.',
+          'Ajustes quiroprácticos específicos al cierre para devolver movilidad articular.'
+        ],
+        note: 'Nota clínica: Si tenés inflamación fuerte, daño en tendón/ligamento/cartílago o dolor de meses, recomendamos iniciar con el Protocolo Completo 3 en 1 para acelerar la recuperación.'
+      },
+      {
+        id: 'ozono-refuerzo',
+        name: 'Ozonoterapia Localizada (Refuerzo / Multi-Zona)',
+        category: 'Desinflamación Celular',
+        badge: 'Regenerativo Puntual',
+        featured: false,
+        duration: '45 a 60 min',
+        price: 30000,
+        priceNote: null,
+        image: './assets/editorial_hero_clinica.jpg',
+        summary: 'Terapia antiinflamatoria celular aplicando oxígeno medicinal y ozono directamente en articulaciones, columna, tendones o múltiples zonas en una sola visita.',
+        pillars: [
+          'Activa la capacidad regenerativa natural del cuerpo y baja la inflamación profunda.',
+          'Permite abarcar numerosas zonas dolorosas en simultáneo en la misma sesión.'
+        ],
+        note: 'Pensada como refuerzo entre sesiones completas o para cuadros inflamatorios localizados y artrosis.'
+      }
+    ];
+
+    // 2) Web-Exclusive Sector & Pathology Programs
+    const WEB_SPECIALS = [
+      {
+        id: 'web-deporte-precomp',
+        name: 'Puesta a Punto Pre-Competencia (Deportistas Salta)',
+        sector: 'Deportistas',
+        badge: 'CrossFit · Pesas · Pole · Fútbol · Artes Marciales',
+        duration: '60 min (o 1 h 40 m si requiere Ozono)',
+        price: 30000,
+        priceLabel: '$30.000 ARS (Muscular/Quiro)',
+        image: './assets/editorial_deportiva_recuperacion.jpg',
+        description: 'Pensado para atletas antes de un torneo o competencia que buscan resolver sobrecargas menores, quitar el miedo a lesionarse y entrar a competir al 100% de movilidad y respuesta neuromuscular. (Si hay tendinitis o esguince inflamado se aplica el 3 en 1 de $50.000).'
+      },
+      {
+        id: 'web-craneal-pack',
+        name: 'Especial Web: Migrañas, Trigémino y Facial (Pack 3 Sesiones)',
+        sector: 'Cabeza y Nervios',
+        badge: 'Exclusivo Web · 10% OFF (Ahorrás $9.000)',
+        duration: '3 sesiones de 60 min',
+        price: 81000,
+        priceLabel: '$81.000 ARS (3 sesiones)',
+        image: './assets/editorial_acupuntura_detalle.jpg',
+        description: 'En migrañas (Arnold, racimo, crónica), neuralgia del trigémino y parálisis facial rara vez se necesita quiropraxia: aplicamos Electroacupuntura neuro-localizada de alta precisión. Podés tomar sesión individual ($30.000) o este bloque web con descuento + Pasaporte VOLVER.'
+      },
+      {
+        id: 'web-ozono-multizona-pack',
+        name: 'Especial Web: Ciclo Ozonoterapia Multi-Zona (Pack 3 Sesiones)',
+        sector: 'Articulaciones y Mayores',
+        badge: 'Exclusivo Web · Artrosis y Tendones',
+        duration: '3 sesiones de 45–60 min',
+        price: 81000,
+        priceLabel: '$81.000 ARS (3 sesiones)',
+        image: './assets/editorial_hero_clinica.jpg',
+        description: 'Aprovecha la ventaja clínica del Ozono para desinflamar múltiples articulaciones en cada sesión (rodillas, manos, cadera, columna lumbar/cervical). Ideal para adultos mayores o trabajadores con desgaste poliarticular.'
+      },
+      {
+        id: 'web-domicilio-clinico',
+        name: 'Atención a Domicilio: Pacientes Mayores o Postrados',
+        sector: 'Domicilio VIP',
+        badge: 'Electro + Ozono en Casa (+ Traslado)',
+        duration: '60 min (o 90 min con Rehabilitación Física)',
+        price: 60000,
+        priceLabel: 'Desde $60.000 ARS + traslado',
+        image: './assets/real_equipo_electro_kwd808.jpg',
+        description: 'Servicio exclusivo para personas mayores o pacientes sin movilidad. Se compone de la sesión clínica necesaria + 1 sesión adicional por bloqueo de consultorio + transporte ida y vuelta. Si incluye rutina de rehabilitación física y ejercicios motrices (90 min), parte desde $90.000 ARS + traslado.'
+      },
+      {
+        id: 'web-domicilio-rehab',
+        name: 'Domicilio Integral + Rehabilitación Motriz Activa (90 min)',
+        sector: 'Domicilio VIP',
+        badge: 'Terapia del Dolor + Ejercicio Terapéutico',
+        duration: '90 min (1 h 30 m en domicilio)',
+        price: 90000,
+        priceLabel: 'Desde $90.000 ARS + traslado',
+        image: './assets/editorial_hero_clinica.jpg',
+        description: 'Abordaje completo en el hogar para pacientes postrados o en recuperación motora: combina Electroacupuntura y/o Ozonoterapia analgésica con ejercicios físicos guiados de rehabilitación funcional (+ traslado ida y vuelta según zona).'
+      }
+    ];
+
+    const ALL_SERVICES = [...CORE_PROTOCOLS, ...WEB_SPECIALS];
+
+    // Tissue-based Triage Data (Gabriel's Exact Clinical Decision Logic)
+    const TRIAGE_ZONES = [
+      {
+        id: 'deporte',
+        label: 'Deportista / Pre-Competencia',
+        sub: 'CrossFit, Pesas, Pole, Fútbol, Artes Marciales'
+      },
+      {
+        id: 'columna',
+        label: 'Columna, Cuello o Nervio Ciático',
+        sub: 'Cervicales, espalda trabada, pinzamiento'
+      },
+      {
+        id: 'cabeza',
+        label: 'Cabeza, Migrañas o Rostro',
+        sub: 'Cefaleas, neuralgia del trigémino, facial'
+      },
+      {
+        id: 'articular',
+        label: 'Articulaciones, Tendón o Desgaste',
+        sub: 'Hombro, rodilla, tobillo, artrosis / mayores'
+      },
+      {
+        id: 'domicilio',
+        label: 'Paciente en Domicilio (Sin movilidad)',
+        sub: 'Adultos mayores o pacientes postrados en Salta'
+      }
+    ];
+
+    const TRIAGE_TISSUES = [
+      {
+        id: 'musculo_nervio',
+        label: 'Músculo o Nervio',
+        sub: 'Contractura, rigidez, descarga o neuralgia'
+      },
+      {
+        id: 'estructural_inflamado',
+        label: 'Tendón, Ligamento o Cartílago',
+        sub: 'Inflamación fuerte, esguince, hueso o pinzamiento'
+      },
+      {
+        id: 'multizona',
+        label: 'Varias Zonas / Poliarticular',
+        sub: 'Dolor en múltiples articulaciones a la vez'
+      }
+    ];
+
+    const TRIAGE_CONTEXTS = [
+      {
+        id: 'reciente_precomp',
+        label: 'Reciente o Pre-Competencia',
+        sub: 'Quiero soltar, prevenir o estar al 100% rápido'
+      },
+      {
+        id: 'cronico_rebelde',
+        label: 'Lleva meses / Ya probé todo',
+        sub: 'Fisio, masajes o pastillas sin resultado real'
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: '¿Cómo sé si necesito la sesión de $30.000 o el Protocolo Completo 3 en 1 de $50.000?',
+        a: 'Nos manejamos con criterio clínico estricto: si tu molestia involucra únicamente músculo o nervio (contracturas, sobrecarga de entrenamiento o rigidez), con Electro Acupuntura + Quiropraxia ($30.000 · 60 min) estás cubierto. En cambio, cuando hay compromiso de tendón, ligamento, cartílago, hueso, pinzamiento o una inflamación de meses, sumar Ozonoterapia en el Protocolo 3 en 1 ($50.000 · ~1 h 40 m) desinflama en profundidad y ahorra sesiones. A nadie le vendemos algo que no necesita.'
+      },
+      {
+        q: '¿Cómo funciona el Pasaporte VOLVER (4+1) y cada cuánto se hace cada sesión?',
+        a: 'No te obligamos a pagar packs cerrados de entrada: abonás por sesión y tu Pasaporte digital se actualiza automáticamente al salir. Al completar tu 4.ª sesión, te regalamos un servicio adicional (Ozonoterapia, Quiropraxia o Electroacupuntura según lo que mejor te haya funcionado o quieras probar). La frecuencia habitual es de 1 vez por semana (o 2 veces por semana en cuadros muy severos), y la mayoría de los pacientes recibe el alta entre la 3.ª y 4.ª sesión.'
+      },
+      {
+        q: '¿Cómo se reserva el turno y qué pasa después de enviar la seña de $20.000?',
+        a: 'Todos los turnos se reservan únicamente con una seña previa de $20.000 ARS al alias gabrielchaya.galicia (a nombre de Marcos Gabriel Chaya, Banco Galicia), descontándose del valor total el día de tu atención. Apenas nos enviás el comprobante por WhatsApp, te agendamos un Evento Oficial de WhatsApp Business con todos los datos, dirección en Bartolomé Mitre 2203 y un recordatorio automático 1 hora antes de tu turno.'
+      },
+      {
+        q: '¿Cómo es el seguimiento post-sesión y por qué indican cero antiinflamatorios?',
+        a: 'Al finalizar tu turno recibís por escrito todas las pautas acordadas en camilla —incluyendo evitar ibuprofeno o diclofenac, ya que nuestras terapias generan una micro-inflamación controlada que activa la reparación natural del tejido y los antiinflamatorios frenan ese proceso—. Además, a los 3 días te enviamos el Semáforo del Dolor para medir tu evolución real y decidir si agendar el próximo encuentro o espaciarlo.'
+      },
+      {
+        q: '¿Realizan atención a domicilio para personas mayores o pacientes postrados?',
+        a: 'Sí. Atendemos en domicilio a adultos mayores o pacientes con incapacidad para trasladarse, llevando equipo de Electroacupuntura y Ozonoterapia, además de rehabilitación física activa. Por el tiempo de traslado y cierre de consultorio, el valor a domicilio se compone de la sesión requerida + 1 sesión adicional + transporte ida y vuelta (y desde $90.000 + traslado cuando incluye 90 min con ejercicios de rehabilitación).'
+      }
+    ];
+
+    // State
+    let triageState = {
+      zoneId: 'deporte',
+      tissueId: 'estructural_inflamado',
+      contextId: 'reciente_precomp'
+    };
+
+    let activeSpecialSector = 'Todos';
+    let cart = [];
+
+    function formatARS(num) {
+      return '$' + Number(num).toLocaleString('es-AR');
+    }
+
+    // Core Clinical Decision Logic
+    function computeTriageRecommendation() {
+      const { zoneId, tissueId, contextId } = triageState;
+
+      if (zoneId === 'domicilio') {
+        const useRehab = contextId === 'cronico_rebelde' || tissueId === 'multizona';
+        const svc = ALL_SERVICES.find((s) => s.id === (useRehab ? 'web-domicilio-rehab' : 'web-domicilio-clinico'));
+        return {
+          service: svc,
+          why: useRehab
+            ? 'Para pacientes postrados o mayores con pérdida de fuerza y dolor crónico, combinamos terapia analgésica (Electro + Ozono) con ejercicios físicos guiados durante 90 minutos en su domicilio.'
+            : 'Nos trasladamos con equipamiento completo de Electroacupuntura y Ozonoterapia al domicilio del paciente. Incluye el valor de la sesión clínica + bloqueo de agenda de consultorio (+ traslado ida y vuelta según barrio).',
+          note: 'Coordinamos por WhatsApp el barrio exacto en Salta para cotizar el traslado ida y vuelta.'
+        };
+      }
+
+      if (zoneId === 'cabeza') {
+        const usePack = contextId === 'cronico_rebelde';
+        const svc = usePack
+          ? ALL_SERVICES.find((s) => s.id === 'web-craneal-pack')
+          : ALL_SERVICES.find((s) => s.id === 'electro-quiro');
+        return {
+          service: svc,
+          customTitle: usePack
+            ? svc.name
+            : 'Sesión Localizada Electroacupuntura Craneal',
+          why: usePack
+            ? 'En migrañas crónicas, cefalea de Arnold, neuralgia del trigémino o secuelas de parálisis facial rara vez hace falta quiropraxia: trabajamos de forma localizada con Electroacupuntura y en cuadros de larga data este Pack Web de 3 sesiones ofrece descuento directo.'
+            : 'En dolores de cabeza y rostro trabajamos de manera localizada con Electroacupuntura neuro-moduladora (60 min), logrando gran alivio desde el primer encuentro sin necesidad de sumar terapias que no requerís.',
+          note: 'Además cada sesión suma en tu Pasaporte VOLVER (a la 4.ª sesión tenés 1 servicio de regalo).'
+        };
+      }
+
+      if (tissueId === 'multizona') {
+        const usePack = contextId === 'cronico_rebelde';
+        const svc = ALL_SERVICES.find((s) => s.id === (usePack ? 'web-ozono-multizona-pack' : 'ozono-refuerzo'));
+        return {
+          service: svc,
+          why: 'A diferencia del electroestimulador (limitado por cantidad de canales simultáneos), la Ozonoterapia nos permite abarcar muchísimas zonas y articulaciones inflamadas en una misma sesión.',
+          note: 'Ideal para artrosis, dolor en varias articulaciones o refuerzo regenerativo profundo.'
+        };
+      }
+
+      if (tissueId === 'estructural_inflamado' || contextId === 'cronico_rebelde') {
+        const svc = ALL_SERVICES.find((s) => s.id === 'protocolo-3en1');
+        return {
+          service: svc,
+          why: 'Cuando hay tendón, ligamento, cartílago, pinzamiento articular o un dolor rebelde de meses, la Ozonoterapia + Electroacupuntura + Quiropraxia en una misma sesión de ~1 h 40 m ataca inflamación, nervio y estructura a la vez, ahorrándote sesiones.',
+          note: 'El más elegido en lesiones deportivas estructurales y dolores crónicos que no cedieron con fisio.'
+        };
+      }
+
+      // Purely muscular / nerve + recent / pre-competition
+      if (zoneId === 'deporte') {
+        const svc = ALL_SERVICES.find((s) => s.id === 'web-deporte-precomp');
+        return {
+          service: svc,
+          why: 'Como buscás descarga muscular, soltar bloqueos menores o llegar al 100% antes de competir sin inflamación tendinosa severa, con Electro Acupuntura + Quiropraxia ($30.000 · 60 min) es suficiente.',
+          note: 'Criterio honesto: si en camilla o tras 1–2 sesiones vemos inflamación profunda, recién ahí evaluamos sumar Ozono.'
+        };
+      }
+
+      const svc = ALL_SERVICES.find((s) => s.id === 'electro-quiro');
+      return {
+        service: svc,
+        why: 'Al tratarse de tensión muscular, contractura o carga nerviosa reciente sin daño de tendón ni cartílago, resolvemos con 60 min de Electro Acupuntura + ajustes quiroprácticos ($30.000) sin hacerte gastar de más.',
+        note: 'Si no mejora al ritmo esperado en las primeras sesiones, podemos combinar Ozonoterapia después.'
+      };
+    }
+
+    function renderTriage() {
+      const zonesEl = document.getElementById('triage-zones');
+      zonesEl.innerHTML = TRIAGE_ZONES.map((z) => {
+        const active = z.id === triageState.zoneId;
+        return `
+          <button type="button" onclick="setTriage('zoneId', '${z.id}')" class="text-left p-3.5 rounded-xl transition-all cursor-pointer min-h-[64px] ${
+            active
+              ? 'bg-obsidian text-[#EEF3F2] border border-obsidian shadow-sm'
+              : 'bg-linen hairline-border text-obsidian hover:bg-mist/70'
+          }">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-sm">${z.label}</span>
+              <span class="w-4 h-4 rounded-full flex items-center justify-center border shrink-0 ${
+                active ? 'border-volverCyan bg-ozone text-[#FAFDFC]' : 'border-slateMuted/40'
+              }">
+                ${active ? '<svg class="w-2.5 h-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>' : ''}
+              </span>
+            </div>
+            <p class="text-xs mt-1 ${active ? 'text-[#B8C9C7]' : 'text-slateMuted'}">${z.sub}</p>
+          </button>
+        `;
+      }).join('');
+
+      const tissueEl = document.getElementById('triage-tissue');
+      tissueEl.innerHTML = TRIAGE_TISSUES.map((t) => {
+        const active = t.id === triageState.tissueId;
+        return `
+          <button type="button" onclick="setTriage('tissueId', '${t.id}')" class="text-left p-3.5 rounded-xl transition-all cursor-pointer min-h-[60px] ${
+            active
+              ? 'bg-obsidian text-[#EEF3F2] border border-obsidian'
+              : 'bg-linen hairline-border text-obsidian hover:bg-mist/70'
+          }">
+            <span class="block font-semibold text-xs sm:text-sm">${t.label}</span>
+            <span class="block text-[11px] mt-0.5 ${active ? 'text-[#B8C9C7]' : 'text-slateMuted'}">${t.sub}</span>
+          </button>
+        `;
+      }).join('');
+
+      const ctxEl = document.getElementById('triage-context');
+      ctxEl.innerHTML = TRIAGE_CONTEXTS.map((c) => {
+        const active = c.id === triageState.contextId;
+        return `
+          <button type="button" onclick="setTriage('contextId', '${c.id}')" class="text-left p-3.5 rounded-xl transition-all cursor-pointer min-h-[58px] ${
+            active
+              ? 'bg-ozone text-[#FAFDFC] border border-ozone'
+              : 'bg-linen hairline-border text-obsidian hover:bg-mist/70'
+          }">
+            <span class="block font-semibold text-xs sm:text-sm">${c.label}</span>
+            <span class="block text-[11px] mt-0.5 ${active ? 'text-[#E3F5F3]' : 'text-slateMuted'}">${c.sub}</span>
+          </button>
+        `;
+      }).join('');
+
+      const rec = computeTriageRecommendation();
+      document.getElementById('triage-rec-category').textContent = rec.service.badge;
+      document.getElementById('triage-rec-title').textContent = rec.customTitle || rec.service.name;
+      document.getElementById('triage-rec-why').textContent = rec.why;
+      document.getElementById('triage-rec-duration').textContent = rec.service.duration;
+      document.getElementById('triage-rec-price').textContent = rec.service.priceLabel || `${formatARS(rec.service.price)} ARS`;
+      document.getElementById('triage-rec-note').textContent = rec.note;
+    }
+
+    function setTriage(key, val) {
+      triageState[key] = val;
+      renderTriage();
+    }
+
+    function applyTriageRecommendation() {
+      const rec = computeTriageRecommendation();
+      const zoneObj = TRIAGE_ZONES.find((z) => z.id === triageState.zoneId);
+      const tissueObj = TRIAGE_TISSUES.find((t) => t.id === triageState.tissueId);
+
+      // Replace single selection cleanly so total matches patient intent
+      cart = [{ ...rec.service, name: rec.customTitle || rec.service.name, qty: 1 }];
+
+      const modSelect = document.getElementById('patient-modality');
+      if (triageState.zoneId === 'domicilio') {
+        modSelect.value = 'Atención a Domicilio (Adulto mayor / Movilidad reducida)';
+      } else if (triageState.zoneId === 'deporte') {
+        modSelect.value = 'Pre-Competencia Deportiva en Consultorio (Mitre 2203)';
+      } else {
+        modSelect.value = 'Consultorio Bartolomé Mitre 2203 (Salta)';
+      }
+
+      const notesEl = document.getElementById('patient-notes');
+      notesEl.value = `Evaluador web: ${zoneObj ? zoneObj.label : ''} · ${tissueObj ? tissueObj.label : ''}.`;
+
+      syncCartUI();
+      openDrawer();
+    }
+
+    // Render Core 3 Catalog Cards
+    function renderCoreCatalog() {
+      const grid = document.getElementById('core-catalog-grid');
+      grid.innerHTML = CORE_PROTOCOLS.map((item) => {
+        const inCart = cart.find((c) => c.id === item.id);
+        const isFeatured = item.featured;
+        return `
+          <article class="rounded-2xl overflow-hidden flex flex-col justify-between transition-all ${
+            isFeatured
+              ? 'bg-obsidian text-[#EEF3F2] border-2 border-ozone shadow-xl relative'
+              : 'bg-porcelain hairline-border text-obsidian hover:border-ozone/50'
+          }">
+            <div>
+              <div class="h-52 overflow-hidden relative bg-obsidian">
+                <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover opacity-90" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t ${isFeatured ? 'from-[#0B1218] via-[#0B1218]/30' : 'from-[#0B1218]/70 via-transparent'} to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded font-mono text-[11px] ${
+                  isFeatured
+                    ? 'bg-gold text-[#0B1218] font-bold'
+                    : 'bg-[#0B1218]/85 text-[#EEF3F2] hairline-dark'
+                }">
+                  ${item.badge}
+                </span>
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded bg-porcelain/95 font-mono text-[11px] text-obsidian font-semibold">
+                  ${item.duration}
+                </span>
+              </div>
+
+              <div class="p-6 space-y-4">
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-wider ${isFeatured ? 'text-volverCyan' : 'text-ozone'} font-semibold">${item.category}</p>
+                  <h3 class="font-serif text-2xl mt-1 leading-snug ${isFeatured ? 'text-[#EEF3F2]' : 'text-obsidian'}">${item.name}</h3>
+                </div>
+
+                <p class="text-xs sm:text-sm leading-relaxed ${isFeatured ? 'text-[#C7D6D4]' : 'text-slateMuted'}">${item.summary}</p>
+
+                <ul class="space-y-2 text-xs leading-relaxed ${isFeatured ? 'text-[#DCE7E5]' : 'text-obsidian/90'}">
+                  ${item.pillars.map((p) => `
+                    <li class="flex items-start gap-2">
+                      <svg class="w-4 h-4 shrink-0 mt-0.5 ${isFeatured ? 'text-volverCyan' : 'text-ozone'}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>${p}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+
+                <div class="p-3 rounded-xl text-[11px] leading-relaxed ${
+                  isFeatured
+                    ? 'bg-obsidianCard hairline-dark text-[#B8C9C7]'
+                    : 'bg-linen hairline-border text-slateMuted'
+                }">
+                  ${item.note}
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 pb-6 pt-4 border-t ${isFeatured ? 'border-[rgba(238,243,242,0.10)]' : 'border-[rgba(14,25,32,0.08)]'} flex items-center justify-between gap-3">
+              <div>
+                <span class="block font-mono text-[10px] uppercase ${isFeatured ? 'text-[#9BB0AE]' : 'text-slateMuted'}">Valor Sesión</span>
+                <span class="font-mono text-xl font-bold ${isFeatured ? 'text-[#EEF3F2]' : 'text-obsidian'}">${formatARS(item.price)}</span>
+              </div>
+
+              <button type="button" onclick="addToCart('${item.id}', true)" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs font-semibold transition-colors cursor-pointer min-h-[44px] ${
+                inCart
+                  ? 'bg-ozone text-[#FAFDFC]'
+                  : isFeatured
+                    ? 'bg-volverCyan text-[#0B1218] hover:bg-[#7DD3FC] font-bold'
+                    : 'bg-obsidian text-[#EEF3F2] hover:bg-ozone'
+              }">
+                <span>${inCart ? `Seleccionado (${inCart.qty})` : 'Elegir protocolo'}</span>
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Render Web Specials Filter & Cards
+    function renderSpecialFilters() {
+      const sectors = ['Todos', ...new Set(WEB_SPECIALS.map((s) => s.sector))];
+      const el = document.getElementById('special-filters');
+      el.innerHTML = sectors.map((sec) => {
+        const active = sec === activeSpecialSector;
+        return `
+          <button type="button" onclick="setSpecialSector('${sec}')" class="shrink-0 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer min-h-[40px] ${
+            active
+              ? 'bg-obsidian text-[#EEF3F2]'
+              : 'bg-porcelain hairline-border text-slateMuted hover:text-obsidian hover:bg-mist'
+          }">${sec}</button>
+        `;
+      }).join('');
+    }
+
+    function setSpecialSector(sec) {
+      activeSpecialSector = sec;
+      renderSpecialFilters();
+      renderSpecialCatalog();
+    }
+
+    function renderSpecialCatalog() {
+      const grid = document.getElementById('special-catalog-grid');
+      const list = WEB_SPECIALS.filter((s) => activeSpecialSector === 'Todos' || s.sector === activeSpecialSector);
+      grid.innerHTML = list.map((item) => {
+        const inCart = cart.find((c) => c.id === item.id);
+        return `
+          <article class="bg-porcelain hairline-border rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 hover:border-ozone/50 transition-all">
+            <div class="flex flex-col sm:flex-row gap-4 items-start">
+              <img src="${item.image}" alt="${item.name}" class="w-full sm:w-28 h-36 sm:h-28 rounded-xl object-cover shrink-0 hairline-border" loading="lazy" />
+              <div class="space-y-1.5">
+                <span class="inline-block font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-goldSoft text-gold font-semibold">${item.badge}</span>
+                <h4 class="font-serif text-xl text-obsidian leading-snug">${item.name}</h4>
+                <p class="text-xs text-slateMuted leading-relaxed">${item.description}</p>
+              </div>
+            </div>
+
+            <div class="pt-3.5 border-t border-[rgba(14,25,32,0.07)] flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="block font-mono text-[10px] uppercase text-slateMuted">${item.duration}</span>
+                <span class="font-mono text-base font-bold text-obsidian">${item.priceLabel}</span>
+              </div>
+              <button type="button" onclick="addToCart('${item.id}', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold transition-colors cursor-pointer min-h-[42px] ${
+                inCart ? 'bg-ozone text-[#FAFDFC]' : 'bg-obsidian text-[#EEF3F2] hover:bg-ozone'
+              }">
+                <span>${inCart ? `Seleccionado (${inCart.qty})` : 'Solicitar por Web'}</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Cart & Drawer Operations
+    function addToCart(serviceId, openAfter = true) {
+      const existing = cart.find((c) => c.id === serviceId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        const item = ALL_SERVICES.find((s) => s.id === serviceId);
+        if (!item) return;
+        cart.push({ ...item, qty: 1 });
+      }
+      if (serviceId.includes('domicilio')) {
+        document.getElementById('patient-modality').value = 'Atención a Domicilio (Adulto mayor / Movilidad reducida)';
+      }
+      syncCartUI();
+      if (openAfter) openDrawer();
+    }
+
+    function changeQty(serviceId, delta) {
+      const idx = cart.findIndex((c) => c.id === serviceId);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      syncCartUI();
+    }
+
+    function clearCart() {
+      cart = [];
+      syncCartUI();
+    }
+
+    function copyAlias() {
+      const alias = 'gabrielchaya.galicia';
+      const btn = document.getElementById('copy-alias-btn');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(alias).catch(() => {});
+      }
+      btn.textContent = 'Alias Copiado';
+      setTimeout(() => {
+        btn.textContent = 'Copiar Alias';
+      }, 2200);
+    }
+
+    function syncCartUI() {
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      const totalARS = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+      const balanceARS = Math.max(0, totalARS - DEPOSIT_ARS);
+      const hasDomicilio = cart.some((c) => c.id.includes('domicilio'));
+
+      document.getElementById('header-cart-badge').textContent = String(totalQty);
+      document.getElementById('mobile-cart-badge').textContent = String(totalQty);
+      document.getElementById('mobile-cart-total').textContent = totalARS > 0 ? formatARS(totalARS) : '$0';
+      document.getElementById('drawer-total').textContent =
+        totalARS > 0 ? `${formatARS(totalARS)} ARS${hasDomicilio ? ' + traslado' : ''}` : '$0 ARS';
+      document.getElementById('drawer-balance').textContent =
+        totalARS > 0 ? `${formatARS(balanceARS)} ARS${hasDomicilio ? ' + traslado' : ''}` : 'Según protocolo elegido';
+
+      const clearBtn = document.getElementById('clear-cart-btn');
+      const itemsContainer = document.getElementById('drawer-items');
+
+      if (cart.length === 0) {
+        clearBtn.classList.add('hidden');
+        itemsContainer.innerHTML = `
+          <div class="p-4 rounded-xl bg-linen hairline-border text-center">
+            <p class="text-xs sm:text-sm font-medium text-obsidian">Todavía no marcaste un protocolo.</p>
+            <p class="text-[11px] text-slateMuted mt-1">Podés elegir el Protocolo 3 en 1 ($50.000), Electro + Quiro ($30.000) o usar el Evaluador Clínico.</p>
+          </div>
+        `;
+      } else {
+        clearBtn.classList.remove('hidden');
+        itemsContainer.innerHTML = cart.map((item) => `
+          <div class="p-3.5 rounded-xl bg-linen hairline-border flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="font-semibold text-xs sm:text-sm text-obsidian truncate">${item.name}</p>
+              <p class="font-mono text-[11px] text-ozone mt-0.5">${formatARS(item.price)} · ${item.duration}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="changeQty('${item.id}', -1)" aria-label="Restar" class="w-8 h-8 rounded-lg bg-porcelain hairline-border flex items-center justify-center text-obsidian hover:bg-mist cursor-pointer">-</button>
+              <span class="font-mono text-xs font-semibold w-5 text-center">${item.qty}</span>
+              <button type="button" onclick="changeQty('${item.id}', 1)" aria-label="Sumar" class="w-8 h-8 rounded-lg bg-porcelain hairline-border flex items-center justify-center text-obsidian hover:bg-mist cursor-pointer">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      renderCoreCatalog();
+      renderSpecialCatalog();
+      updateWhatsappPreview();
+    }
+
+    function updateWhatsappPreview() {
+      const name = (document.getElementById('patient-name')?.value || '').trim();
+      const modality = document.getElementById('patient-modality')?.value || 'Consultorio Bartolomé Mitre 2203 (Salta)';
+      const day = document.getElementById('patient-day')?.value || 'Próximo turno disponible';
+      const slot = document.getElementById('patient-slot')?.value || 'Mañana (08:00 a 12:30)';
+      const notes = (document.getElementById('patient-notes')?.value || '').trim();
+      const totalARS = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+      const balanceARS = Math.max(0, totalARS - DEPOSIT_ARS);
+      const hasDomicilio = cart.some((c) => c.id.includes('domicilio')) || modality.includes('Domicilio');
+
+      const lines = [
+        'Hola Gabriel, vengo desde la web de VOLVER y quiero reservar un turno:',
+        ''
+      ];
+
+      if (name) lines.push(`Paciente: ${name}`);
+
+      if (cart.length > 0) {
+        lines.push('Protocolo elegido:');
+        cart.forEach((item) => {
+          lines.push(`- ${item.qty}x ${item.name} (${formatARS(item.price * item.qty)} ARS)`);
+        });
+        lines.push(`Valor total: ${formatARS(totalARS)} ARS${hasDomicilio ? ' + traslado ida y vuelta' : ''}`);
+        lines.push(`Seña para bloquear turno: $20.000 ARS (Alias: gabrielchaya.galicia)`);
+        lines.push(`Saldo restante en sesión: ${formatARS(balanceARS)} ARS${hasDomicilio ? ' + traslado' : ''}`);
+      } else {
+        lines.push('Protocolo: A confirmar según evaluación (envío seña de $20.000 ARS para reservar)');
+      }
+
+      lines.push('');
+      lines.push(`Modalidad: ${modality}`);
+      lines.push(`Preferencia horaria: ${day} · ${slot}`);
+      if (notes) lines.push(`Contexto / Deporte / Zona: ${notes}`);
+      lines.push('');
+      lines.push('Te adjunto a continuación el comprobante de la seña para agendar el Evento de WhatsApp.');
+
+      const text = lines.join('\n');
+      const previewEl = document.getElementById('whatsapp-preview');
+      const linkEl = document.getElementById('whatsapp-submit-link');
+      if (previewEl) previewEl.textContent = text;
+      if (linkEl) linkEl.href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+    }
+
+    function openDrawer() {
+      document.getElementById('drawer-backdrop').classList.remove('opacity-0', 'pointer-events-none');
+      document.getElementById('concierge-drawer').classList.remove('translate-x-full');
+      updateWhatsappPreview();
+    }
+
+    function closeDrawer() {
+      document.getElementById('drawer-backdrop').classList.add('opacity-0', 'pointer-events-none');
+      document.getElementById('concierge-drawer').classList.add('translate-x-full');
+    }
+
+    function renderFaqs() {
+      const list = document.getElementById('faq-list');
+      list.innerHTML = FAQS.map((item, idx) => `
+        <div class="faq-item bg-porcelain hairline-border rounded-xl overflow-hidden" data-open="${idx === 0 ? 'true' : 'false'}">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 cursor-pointer min-h-[56px]">
+            <span class="font-serif text-lg sm:text-xl text-obsidian leading-snug">${item.q}</span>
+            <svg class="faq-chevron w-5 h-5 text-ozone shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-content">
+            <div class="faq-inner">
+              <div class="px-6 pb-5 pt-1 text-sm text-slateMuted leading-relaxed border-t border-[rgba(14,25,32,0.06)]">
+                ${item.a}
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleFaq(btn) {
+      const parent = btn.closest('.faq-item');
+      const isOpen = parent.getAttribute('data-open') === 'true';
+      document.querySelectorAll('.faq-item').forEach((el) => el.setAttribute('data-open', 'false'));
+      parent.setAttribute('data-open', isOpen ? 'false' : 'true');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeDrawer();
+    });
+
+    // Initialize
+    renderTriage();
+    renderSpecialFilters();
+    syncCartUI();
+    renderFaqs();
+  </script>
+</body>
+</html>
