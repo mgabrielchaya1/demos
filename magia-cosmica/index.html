@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Magia Cósmica 33 — Tarot, Alta Magia Ritual &amp; Tienda Holística</title>
+  <title>Magia Cósmica 33 — Tarot, Mesa Cuántica, Alta Magia &amp; Tienda Holística</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -14,13 +14,13 @@
       theme: {
         extend: {
           colors: {
-            obsidian: '#0E0B10',
-            plum: '#19131C',
+            obsidian: '#0D0A12',
+            amethyst: '#181224',
             burgundy: '#7C2438',
             gold: '#C9A45C',
-            goldLight: '#DFC388',
-            bone: '#F2ECE4',
-            mist: '#B4A8B8',
+            goldLight: '#E2C686',
+            bone: '#F4EFE6',
+            mist: '#B8AEC8',
           },
           fontFamily: {
             serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
@@ -33,13 +33,13 @@
   </script>
   <style>
     :root {
-      --surface-primary: #0E0B10;
-      --surface-secondary: #19131C;
-      --ink-primary: #F2ECE4;
-      --ink-secondary: #B4A8B8;
+      --surface-primary: #0D0A12;
+      --surface-secondary: #181224;
+      --ink-primary: #F4EFE6;
+      --ink-secondary: #B8AEC8;
       --accent-gold: #C9A45C;
       --accent-burgundy: #7C2438;
-      --hairline: rgba(201, 164, 92, 0.16);
+      --hairline: rgba(201, 164, 92, 0.18);
     }
 
     body {
@@ -49,36 +49,35 @@
       overflow-x: hidden;
     }
 
-    /* Subtle film grain SVG noise overlay */
     .noise-overlay {
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: 60;
       opacity: 0.03;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
     .editorial-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      letter-spacing: -0.025em;
-      line-height: 1.05;
+      letter-spacing: -0.03em;
+      line-height: 1.04;
     }
 
     .hairline-card {
-      background: linear-gradient(160deg, rgba(25, 19, 28, 0.85), rgba(14, 11, 16, 0.94));
+      background: linear-gradient(160deg, rgba(24, 18, 36, 0.88), rgba(13, 10, 18, 0.95));
       border: 1px solid var(--hairline);
-      transition: border-color 0.4s ease, transform 0.4s ease;
+      transition: border-color 0.35s ease, transform 0.35s ease;
     }
 
     .hairline-card:hover {
-      border-color: rgba(201, 164, 92, 0.42);
+      border-color: rgba(201, 164, 92, 0.45);
     }
 
     .reveal {
       opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(16px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .reveal.is-visible {
@@ -101,14 +100,13 @@
     }
   </style>
 </head>
-<body class="antialiased selection:bg-burgundy/50 selection:text-bone pb-20 md:pb-0">
+<body class="antialiased selection:bg-burgundy/60 selection:text-bone pb-20 md:pb-0">
   <div class="noise-overlay" aria-hidden="true"></div>
 
-  <!-- Minimalist Sticky Navigation -->
-  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/75 backdrop-blur-md border-b border-gold/15">
+  <!-- Minimalist Sticky Header -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/80 backdrop-blur-md border-b border-gold/15">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-      <a href="#inicio" class="flex items-center gap-3 group">
-        <!-- Fine inline SVG emblem inspired by the account's burgundy/gold crescent & cauldron -->
+      <a href="#inicio" class="flex items-center gap-3 group cursor-pointer">
         <svg class="w-7 h-7 text-gold transition-transform duration-500 group-hover:rotate-12" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
           <circle cx="16" cy="16" r="14" stroke-opacity="0.35" />
           <path d="M18.5 7.5a8.5 8.5 0 1 0 5.5 14.9A7 7 0 1 1 18.5 7.5Z" />
@@ -120,104 +118,136 @@
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.18em] text-mist">
-        <a href="#guia" class="hover:text-gold transition-colors">Guía 2 Pasos</a>
-        <a href="#catalogo" class="hover:text-gold transition-colors">Catálogo</a>
-        <a href="#sobre-mi" class="hover:text-gold transition-colors">Agostina</a>
+      <nav class="hidden lg:flex items-center gap-7 text-[11px] uppercase tracking-[0.18em] text-mist">
+        <a href="#oraculo" class="hover:text-gold transition-colors">Diagnosticador</a>
+        <a href="#catalogo" class="hover:text-gold transition-colors">Tarifario &amp; Mesa Cuántica</a>
+        <a href="#grimorio" class="hover:text-gold transition-colors">7 Líneas Rituales</a>
+        <a href="#testimonios" class="hover:text-gold transition-colors">Casos Reales</a>
         <a href="#faq" class="hover:text-gold transition-colors">Dudas</a>
       </nav>
 
-      <button onclick="toggleCart()" class="inline-flex items-center gap-2.5 px-4 py-2 border border-gold/35 bg-plum/70 hover:border-gold text-bone text-xs uppercase tracking-[0.16em] transition-colors">
+      <button onclick="toggleCart()" class="cursor-pointer inline-flex items-center gap-2.5 px-4 py-2 border border-gold/40 bg-amethyst/80 hover:border-gold text-bone text-xs uppercase tracking-[0.16em] transition-colors min-h-[40px]">
         <i data-lucide="shopping-bag" class="w-3.5 h-3.5 text-gold" stroke-width="1.5"></i>
-        <span class="hidden sm:inline">Consulta</span>
-        <span id="cart-badge" class="text-gold font-semibold">0</span>
+        <span class="hidden sm:inline">Mi Consulta</span>
+        <span id="cart-badge" class="text-goldLight font-semibold">0</span>
       </button>
     </div>
   </header>
 
-  <!-- Full-Bleed Editorial Hero -->
+  <!-- Asymmetric 65/35 Editorial Hero with Frosted Glass Card -->
   <section id="inicio" class="relative min-h-[92vh] flex items-end pb-14 sm:pb-20 pt-28 overflow-hidden">
-    <!-- Clean full-bleed editorial photograph -->
     <img
       src="./assets/hero_altar_editorial.jpg"
-      alt="Mesa de lectura de tarot, velas y cuarzos - Magia Cósmica 33"
+      alt="Altar ritual de tarot, velas y cuarzos - Magia Cósmica 33"
       class="absolute inset-0 w-full h-full object-cover object-center scale-[1.02]"
     />
-    <!-- Multi-layered editorial vignette & burgundy ambient glow -->
-    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-obsidian/35"></div>
-    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/45 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/80 to-obsidian/35"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/95 via-obsidian/65 to-obsidian/30"></div>
     <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-burgundy/25 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-24 right-10 w-80 h-80 rounded-full bg-amethyst/60 blur-3xl pointer-events-none"></div>
 
     <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
-      <div class="max-w-3xl space-y-6">
-        <div class="flex items-center gap-3">
-          <span class="h-px w-8 bg-gold/60"></span>
-          <span class="text-[11px] uppercase tracking-[0.24em] text-goldLight">Zapala, Neuquén · Atención Online a todo el país</span>
+      <div class="grid lg:grid-cols-12 gap-10 items-end">
+        <!-- 65% Monumental Editorial Column -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="flex items-center gap-3">
+            <span class="h-px w-8 bg-gold/60"></span>
+            <span class="text-[11px] uppercase tracking-[0.24em] text-goldLight">Zapala, Neuquén · Atención Online y Presencial</span>
+          </div>
+
+          <h1 class="editorial-title text-bone font-normal" style="font-size: clamp(2.6rem, 5.8vw, 5.4rem);">
+            Tu energía, tu destino,<br />
+            <span class="italic text-goldLight">tu magia</span> con diagnóstico real.
+          </h1>
+
+          <p class="text-sm sm:text-base text-mist max-w-xl leading-relaxed">
+            Lecturas de Tarot y Péndulo desde <strong class="text-bone font-medium">$2.500</strong>, sesiones express de Mesa Cuántica, Registros Akáshicos, Formación Lenormand y Alta Magia Ritual con evaluación energética previa.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-5 pt-2">
+            <a href="#catalogo" class="cursor-pointer inline-flex items-center gap-3 px-6 py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors min-h-[44px]">
+              <span>Ver Tarifario Oficial</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" stroke-width="1.5"></i>
+            </a>
+            <a href="#oraculo" class="cursor-pointer inline-flex items-center gap-2.5 py-3 text-xs uppercase tracking-[0.18em] text-bone border-b border-gold/40 hover:border-gold hover:text-goldLight transition-colors min-h-[44px]">
+              <i data-lucide="compass" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+              <span>Diagnosticador en 2 Pasos</span>
+            </a>
+          </div>
         </div>
 
-        <h1 class="editorial-title text-bone font-normal" style="font-size: clamp(2.75rem, 6.2vw, 5.4rem);">
-          Pedir, actuar y sostener.<br />
-          <span class="italic text-goldLight">Claridad sin filtro</span> para tu energía.
-        </h1>
-
-        <p class="text-sm sm:text-base text-mist max-w-xl leading-relaxed font-normal">
-          Tarot evolutivo, videncia, diagnóstico energético previo, alta magia ritual, Registros Akáshicos y tienda holística. Elegí tu lectura o ritual con criterio y coordiná directo por WhatsApp.
-        </p>
-
-        <div class="flex flex-wrap items-center gap-5 pt-2">
-          <a href="#catalogo" class="inline-flex items-center gap-3 px-6 py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors">
-            <span>Explorar Catálogo</span>
-            <i data-lucide="arrow-right" class="w-4 h-4" stroke-width="1.5"></i>
-          </a>
-          <a href="#guia" class="inline-flex items-center gap-2.5 py-3 text-xs uppercase tracking-[0.18em] text-bone border-b border-gold/40 hover:border-gold hover:text-goldLight transition-colors">
-            <i data-lucide="compass" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-            <span>No sé qué elegir</span>
-          </a>
+        <!-- 35% Frosted Glass Featured Tarifario Card -->
+        <div class="lg:col-span-4 bg-amethyst/65 backdrop-blur-md border border-gold/25 p-6 space-y-4">
+          <div class="flex items-center justify-between border-b border-gold/15 pb-3">
+            <span class="text-[10px] uppercase tracking-[0.22em] text-gold">Acceso Rápido · Destacadas</span>
+            <i data-lucide="sparkles" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+          </div>
+          <ul class="space-y-3 text-xs">
+            <li class="flex items-center justify-between gap-2">
+              <span class="text-bone">5 Preguntas al Péndulo + Oráculo</span>
+              <span class="font-serif text-lg text-goldLight">$2.500</span>
+            </li>
+            <li class="flex items-center justify-between gap-2">
+              <span class="text-bone">3 Preguntas de Tarot + Oráculo</span>
+              <span class="font-serif text-lg text-goldLight">$4.000</span>
+            </li>
+            <li class="flex items-center justify-between gap-2">
+              <span class="text-bone">Mesa Cuántica · Descarga + Chakras</span>
+              <span class="font-serif text-lg text-goldLight">$7.000</span>
+            </li>
+            <li class="flex items-center justify-between gap-2">
+              <span class="text-bone">Evaluación Energética Express</span>
+              <span class="font-serif text-lg text-goldLight">$12.900</span>
+            </li>
+          </ul>
+          <button onclick="addToCart('tarot-3'); toggleCart(true);" class="cursor-pointer w-full py-2.5 border border-gold/40 hover:bg-gold hover:text-obsidian text-goldLight text-[11px] uppercase tracking-[0.18em] font-semibold transition-colors min-h-[44px]">
+            Reservar 3 Preguntas ($4.000)
+          </button>
         </div>
       </div>
 
-      <!-- Editorial hairline strip -->
+      <!-- Live Social Proof & Metrics Strip -->
       <div class="mt-14 pt-6 border-t border-gold/15 grid grid-cols-2 sm:grid-cols-4 gap-6 text-xs">
         <div>
-          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Método</span>
-          <span class="text-bone/90">Diagnóstico previo al ritual</span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Lecturas Low Cost</span>
+          <span class="text-bone/90">Desde $2.500 con consejo oracular</span>
+        </div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Mesa Cuántica</span>
+          <span class="text-bone/90">5 tratamientos express ($7.000 a $17.900)</span>
+        </div>
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Prueba Social Real</span>
+          <span class="text-bone/90">+4 carpetas de casos (Clientes IX a XII)</span>
         </div>
         <div>
           <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Modalidad</span>
-          <span class="text-bone/90">100% Online o Presencial</span>
-        </div>
-        <div>
-          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Tienda</span>
-          <span class="text-bone/90">Velas, roll-ons y sahumerios</span>
-        </div>
-        <div>
-          <span class="text-[10px] uppercase tracking-[0.2em] text-gold block mb-1">Pagos</span>
-          <span class="text-bone/90">Transferencia directa</span>
+          <span class="text-bone/90">Audio/Archivo Online y Zapala Presencial</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive 2-Step Guided Selector -->
-  <section id="guia" class="py-20 sm:py-28 border-t border-gold/15 relative">
-    <div class="absolute top-0 right-0 w-80 h-80 bg-burgundy/15 rounded-full blur-3xl pointer-events-none"></div>
+  <!-- Motor 1: Interactive 2-Step Oracular Configurator -->
+  <section id="oraculo" class="py-20 sm:py-28 border-t border-gold/15 relative">
+    <div class="absolute top-10 right-0 w-80 h-80 bg-burgundy/15 rounded-full blur-3xl pointer-events-none"></div>
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-start">
         <div class="lg:col-span-5 space-y-4 reveal">
-          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Orientación en 2 pasos</span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Motor Interactivo · Orientación</span>
           <h2 class="editorial-title text-3xl sm:text-5xl text-bone">
-            ¿No sabés por dónde <span class="italic text-goldLight">empezar</span>?
+            ¿Qué energía necesitás <span class="italic text-goldLight">destrabar</span> hoy?
           </h2>
           <p class="text-sm text-mist leading-relaxed">
-            Cada situación económica, afectiva o energética requiere un abordaje distinto. Respondé estas dos preguntas para saber exactamente qué pedir antes de escribirme.
+            No todo problema económico o vincular necesita el mismo trabajo. Elegí tu situación y el nivel de profundidad para ver qué sesión de mi tarifario oficial te corresponde.
           </p>
           <div class="pt-4 flex items-center gap-3 text-xs text-mist">
-            <span id="step-dot-1" class="w-6 h-6 flex items-center justify-center border border-gold text-gold">1</span>
-            <span class="h-px w-6 bg-gold/25"></span>
-            <span id="step-dot-2" class="w-6 h-6 flex items-center justify-center border border-gold/25 text-mist">2</span>
-            <span class="h-px w-6 bg-gold/25"></span>
-            <span id="step-dot-3" class="w-6 h-6 flex items-center justify-center border border-gold/25 text-mist">
-              <i data-lucide="check" class="w-3 h-3" stroke-width="1.5"></i>
+            <span id="step-dot-1" class="w-7 h-7 flex items-center justify-center border border-gold text-gold">1</span>
+            <span class="h-px w-8 bg-gold/25"></span>
+            <span id="step-dot-2" class="w-7 h-7 flex items-center justify-center border border-gold/25 text-mist">2</span>
+            <span class="h-px w-8 bg-gold/25"></span>
+            <span id="step-dot-3" class="w-7 h-7 flex items-center justify-center border border-gold/25 text-mist">
+              <i data-lucide="check" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </span>
           </div>
         </div>
@@ -225,39 +255,42 @@
         <div class="lg:col-span-7 hairline-card p-6 sm:p-8 reveal">
           <!-- Step 1 -->
           <div id="guide-step-1" class="space-y-5">
-            <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 01 · ¿Qué área querés ordenar hoy?</p>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 01 · Seleccioná el área principal de tu consulta</p>
             <div class="grid sm:grid-cols-2 gap-3.5">
-              <button onclick="setGuideArea('amor')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+              <button onclick="setGuideArea('tarot_dudas')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors group">
                 <div class="flex items-center justify-between mb-2">
-                  <i data-lucide="heart" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                  <i data-lucide="eye" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <span class="text-[10px] uppercase tracking-wider text-goldLight">$2.500 – $8.800</span>
                 </div>
-                <p class="font-serif text-xl text-bone">Amor y Vínculos</p>
-                <p class="text-xs text-mist mt-1">Dudas de pareja, intuición o terceros.</p>
+                <p class="font-serif text-xl text-bone">Dudas Puntuales &amp; Vínculos</p>
+                <p class="text-xs text-mist mt-1">Preguntas al Tarot, Péndulo o Lectura de 4 Cuerpos.</p>
               </button>
-              <button onclick="setGuideArea('dinero')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+
+              <button onclick="setGuideArea('cansancio_chakras')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors group">
                 <div class="flex items-center justify-between mb-2">
-                  <i data-lucide="coins" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                  <i data-lucide="sparkles" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <span class="text-[10px] uppercase tracking-wider text-goldLight">$7.000 – $17.900</span>
                 </div>
-                <p class="font-serif text-xl text-bone">Dinero, Trabajo y Ventas</p>
-                <p class="text-xs text-mist mt-1">Destrabar caminos, clientes o estabilidad.</p>
+                <p class="font-serif text-xl text-bone">Cansancio, Bloqueo o Chakras</p>
+                <p class="text-xs text-mist mt-1">Sesión Express de Mesa Cuántica: descarga, limpieza y abre caminos.</p>
               </button>
-              <button onclick="setGuideArea('energia')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+
+              <button onclick="setGuideArea('alta_magia')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors group">
                 <div class="flex items-center justify-between mb-2">
-                  <i data-lucide="shield" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                  <i data-lucide="flame" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <span class="text-[10px] uppercase tracking-wider text-goldLight">$12.900 – $30.000</span>
                 </div>
-                <p class="font-serif text-xl text-bone">Cansancio o Cargas</p>
-                <p class="text-xs text-mist mt-1">Vampiros energéticos, envidias o trabas.</p>
+                <p class="font-serif text-xl text-bone">Ritual, Limpieza o Trabajo Fuerte</p>
+                <p class="text-xs text-mist mt-1">Evaluación Energética previa para saladuras, enemigos, pareja o ventas.</p>
               </button>
-              <button onclick="setGuideArea('proposito')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors group">
+
+              <button onclick="setGuideArea('alma_formacion')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors group">
                 <div class="flex items-center justify-between mb-2">
-                  <i data-lucide="key-round" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-mist group-hover:text-gold transition-colors" stroke-width="1.5"></i>
+                  <i data-lucide="book-open" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
+                  <span class="text-[10px] uppercase tracking-wider text-goldLight">R.A &amp; Lenormand</span>
                 </div>
-                <p class="font-serif text-xl text-bone">Propósito y Formación</p>
-                <p class="text-xs text-mist mt-1">Registros Akáshicos o aprender Lenormand.</p>
+                <p class="font-serif text-xl text-bone">Registros Akáshicos o Formación</p>
+                <p class="text-xs text-mist mt-1">Sesión de 45-50 min con tus guías o Curso de Baraja Gitana (36 cartas).</p>
               </button>
             </div>
           </div>
@@ -265,35 +298,39 @@
           <!-- Step 2 -->
           <div id="guide-step-2" class="hidden space-y-5">
             <div class="flex items-center justify-between">
-              <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 02 · ¿Cómo preferís avanzar?</p>
-              <button onclick="resetGuide()" class="text-xs text-mist hover:text-gold underline">Volver</button>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-gold">Paso 02 · ¿Qué intensidad buscás hoy?</p>
+              <button onclick="resetGuide()" class="cursor-pointer text-xs text-mist hover:text-gold underline">Cambiar área</button>
             </div>
             <div class="grid sm:grid-cols-2 gap-3.5">
-              <button onclick="setGuideDepth('rapido')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors">
+              <button onclick="setGuideDepth('express')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors">
                 <i data-lucide="zap" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
-                <p class="font-serif text-xl text-bone">Claridad rápida (Low Cost)</p>
-                <p class="text-xs text-mist mt-1">1 a 3 preguntas concretas o primer diagnóstico.</p>
+                <p id="depth-title-1" class="font-serif text-xl text-bone">Opción Express / Puntual</p>
+                <p id="depth-desc-1" class="text-xs text-mist mt-1">Para resolver rápido y con inversión accesible.</p>
               </button>
-              <button onclick="setGuideDepth('profundo')" class="text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/50 transition-colors">
-                <i data-lucide="flame" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
-                <p class="font-serif text-xl text-bone">Trabajo o Lectura Profunda</p>
-                <p class="text-xs text-mist mt-1">Sesión completa, ritual específico o formación.</p>
+              <button onclick="setGuideDepth('completo')" class="cursor-pointer text-left p-4 border border-gold/15 hover:border-gold/60 bg-obsidian/60 transition-colors">
+                <i data-lucide="layers" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
+                <p id="depth-title-2" class="font-serif text-xl text-bone">Opción Completa / Integral</p>
+                <p id="depth-desc-2" class="text-xs text-mist mt-1">Abordaje completo de todas las áreas involucradas.</p>
               </button>
             </div>
           </div>
 
-          <!-- Step 3 Result -->
+          <!-- Step 3 Recommendation -->
           <div id="guide-result" class="hidden space-y-5">
             <div class="flex items-center justify-between">
-              <span class="text-[11px] uppercase tracking-[0.2em] text-gold">Recomendación para vos</span>
-              <button onclick="resetGuide()" class="text-xs text-mist hover:text-gold underline">Elegir de nuevo</button>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-gold">Diagnóstico Recomendado</span>
+              <button onclick="resetGuide()" class="cursor-pointer text-xs text-mist hover:text-gold underline">Reiniciar</button>
             </div>
-            <div class="p-5 border border-gold/30 bg-obsidian/70 space-y-3">
+            <div class="p-5 border border-gold/35 bg-obsidian/80 space-y-3">
+              <span id="guide-rec-badge" class="inline-block px-2.5 py-0.5 bg-amethyst border border-gold/30 text-[10px] uppercase tracking-[0.18em] text-gold"></span>
               <h3 id="guide-rec-title" class="font-serif text-2xl sm:text-3xl text-bone"></h3>
               <p id="guide-rec-desc" class="text-sm text-mist leading-relaxed"></p>
               <div class="pt-3 flex flex-wrap items-center justify-between gap-4 border-t border-gold/15">
-                <span id="guide-rec-price" class="font-serif text-2xl text-goldLight"></span>
-                <button id="guide-rec-btn" class="inline-flex items-center gap-2 px-5 py-2.5 bg-gold text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:bg-goldLight transition-colors">
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.16em] text-mist block">Arancel Oficial</span>
+                  <span id="guide-rec-price" class="font-serif text-3xl text-goldLight"></span>
+                </div>
+                <button id="guide-rec-btn" class="cursor-pointer inline-flex items-center gap-2 px-5 py-3 bg-gold text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:bg-goldLight transition-colors min-h-[44px]">
                   <i data-lucide="plus" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                   <span>Sumar a mi consulta</span>
                 </button>
@@ -305,20 +342,20 @@
     </div>
   </section>
 
-  <!-- Unified Catalog (Services + Rituals + Holistic Store) -->
-  <section id="catalogo" class="py-20 sm:py-28 bg-plum/45 border-t border-gold/15">
+  <!-- Motor 2: Official Tarifario & Mesa Cuántica Catalog -->
+  <section id="catalogo" class="py-20 sm:py-28 bg-amethyst/35 border-t border-gold/15">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12 reveal">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal">
         <div>
-          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Servicios &amp; Tienda Holística</span>
-          <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Catálogo Unificado</h2>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Valores Reales de Destacadas</span>
+          <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Lecturas, Mesa Cuántica &amp; Evaluaciones</h2>
         </div>
         <div class="flex flex-wrap gap-2" id="filter-tabs">
-          <button onclick="filterCatalog('all')" data-cat="all" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors">Todos</button>
-          <button onclick="filterCatalog('tarot')" data-cat="tarot" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Tarot</button>
-          <button onclick="filterCatalog('rituales')" data-cat="rituales" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Rituales</button>
-          <button onclick="filterCatalog('registros')" data-cat="registros" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Registros &amp; Cursos</button>
-          <button onclick="filterCatalog('tienda')" data-cat="tienda" class="filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors">Tienda</button>
+          <button onclick="filterCatalog('all')" data-cat="all" class="cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors min-h-[40px]">Todos (15)</button>
+          <button onclick="filterCatalog('lecturas')" data-cat="lecturas" class="cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors min-h-[40px]">Lecturas Low Cost</button>
+          <button onclick="filterCatalog('mesa_cuantica')" data-cat="mesa_cuantica" class="cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors min-h-[40px]">Mesa Cuántica</button>
+          <button onclick="filterCatalog('evaluacion_rituales')" data-cat="evaluacion_rituales" class="cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors min-h-[40px]">Evaluación Energética</button>
+          <button onclick="filterCatalog('formacion_tienda')" data-cat="formacion_tienda" class="cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors min-h-[40px]">R. Akáshicos, Cursos &amp; Tienda</button>
         </div>
       </div>
 
@@ -328,51 +365,124 @@
     </div>
   </section>
 
-  <!-- About Agostina (Asymmetric Editorial Spread) -->
-  <section id="sobre-mi" class="py-20 sm:py-28 border-t border-gold/15">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid md:grid-cols-12 gap-12 items-center">
-      <div class="md:col-span-5 reveal">
-        <div class="relative overflow-hidden border border-gold/25 aspect-[4/5] max-w-sm mx-auto bg-plum">
-          <img
-            src="./assets/feed_1_DcKMcW4RG8Y.jpg"
-            alt="Agostina Diaz - Magia Cósmica 33"
-            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent"></div>
+  <!-- Interactive Grimorio: The 7 Real Lines from her CATALOGO Highlight -->
+  <section id="grimorio" class="py-20 sm:py-28 border-t border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="max-w-3xl mb-10 reveal">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Catálogo de Alta Magia Ritual y Hechicería</span>
+        <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">
+          Las 7 Líneas de <span class="font-script text-goldLight text-5xl sm:text-6xl font-normal px-1">Trabajo Espiritual</span>
+        </h2>
+        <p class="text-sm text-mist mt-2 leading-relaxed">
+          Explorá los trabajos específicos de mi carpeta <strong class="text-bone font-medium">CATÁLOGO</strong>. Podés seleccionar cualquier ritual para consultarlo junto con tu Evaluación Energética Previa ($12.900 Express / $30.000 Completa).
+        </p>
+      </div>
+
+      <!-- 7 Line Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8 reveal" id="grimoire-tabs">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div id="grimoire-panel" class="hairline-card p-6 sm:p-8 reveal">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Verbatim Testimonials (from CLIENTES XII) & About Agostina -->
+  <section id="testimonios" class="py-20 sm:py-28 bg-amethyst/35 border-t border-gold/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-20">
+      <!-- Real Testimonials -->
+      <div>
+        <div class="mb-10 reveal">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Historias Destacadas · Clientes IX a XII</span>
+          <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Devoluciones Reales por WhatsApp</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="hairline-card p-6 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-xs text-gold">
+                <span class="uppercase tracking-[0.16em]">Limpieza Energética</span>
+                <i data-lucide="message-square-quote" class="w-4 h-4" stroke-width="1.5"></i>
+              </div>
+              <p class="text-sm text-bone/90 italic leading-relaxed">
+                "Venía sintiéndome bastante cargada y emocionalmente agotada. Después de la limpieza sentí una sensación de alivio y tranquilidad... Para mí no fue simplemente una limpieza, sino volver a mi eje."
+              </p>
+            </div>
+            <div class="pt-3 border-t border-gold/15 text-xs text-mist flex items-center justify-between">
+              <span>Joha · Cliente verificada</span>
+              <span class="text-goldLight">Carpeta CLIENTES XII</span>
+            </div>
+          </article>
+
+          <article class="hairline-card p-6 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-xs text-gold">
+                <span class="uppercase tracking-[0.16em]">Limpieza + Abre Caminos</span>
+                <i data-lucide="message-square-quote" class="w-4 h-4" stroke-width="1.5"></i>
+              </div>
+              <p class="text-sm text-bone/90 italic leading-relaxed">
+                "Uno o dos días después que hablamos cambió todo totalmente... En lo laboral publiqué mis servicios a domicilio hace una semana y ya me salieron trabajos. Fue haciendo efecto tanto limpieza como abre caminos."
+              </p>
+            </div>
+            <div class="pt-3 border-t border-gold/15 text-xs text-mist flex items-center justify-between">
+              <span>Cin · Cliente verificada</span>
+              <span class="text-goldLight">Carpeta CLIENTES XII</span>
+            </div>
+          </article>
+
+          <article class="hairline-card p-6 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-xs text-gold">
+                <span class="uppercase tracking-[0.16em]">Saladura + Atadura Laboral</span>
+                <i data-lucide="message-square-quote" class="w-4 h-4" stroke-width="1.5"></i>
+              </div>
+              <p class="text-sm text-bone/90 italic leading-relaxed">
+                "Limpiamos una saladura de hace años con rituales + ungüento y baño preparado (viajó desde Córdoba a Zapala) e hicimos atadura para una persona del área laboral: 'Hoy noté en mi oficina estaba más liberada, mucho mejor!!'"
+              </p>
+            </div>
+            <div class="pt-3 border-t border-gold/15 text-xs text-mist flex items-center justify-between">
+              <span>Caso Córdoba → Zapala</span>
+              <span class="text-goldLight">Carpeta CLIENTES XII</span>
+            </div>
+          </article>
         </div>
       </div>
-      <div class="md:col-span-7 space-y-6 reveal">
-        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Quién está detrás</span>
-        <h2 class="editorial-title text-3xl sm:text-5xl text-bone">
-          Soy <span class="font-script text-goldLight text-5xl sm:text-6xl font-normal px-1">Agostina Diaz</span>
-        </h2>
-        <p class="text-sm sm:text-base text-mist leading-relaxed">
-          Bruja, hechicera, tarotista y médium. Trabajo con <strong class="text-bone font-medium">Alta Magia Ritual, Brujería Ancestral, Herbolaria y Registros Akáshicos</strong> desde Zapala, Neuquén hacia todo el país.
-        </p>
-        <p class="text-sm sm:text-base text-mist leading-relaxed">
-          La magia acompaña el proceso, pero requiere coherencia entre lo que pedís y lo que sostenés. Antes de encender cualquier vela, hacemos una evaluación real para ir directo a lo que está trabando tu camino.
-        </p>
-        <div class="grid sm:grid-cols-2 gap-4 pt-2">
-          <div class="p-4 border border-gold/15 bg-plum/50">
-            <i data-lucide="eye" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
-            <p class="font-serif text-xl text-bone">Lecturas sin filtro</p>
-            <p class="text-xs text-mist mt-1">Respuestas directas en tarot y videncia para decidir con claridad.</p>
+
+      <!-- About Agostina Diaz -->
+      <div class="grid md:grid-cols-12 gap-12 items-center pt-6 border-t border-gold/15">
+        <div class="md:col-span-5 reveal">
+          <div class="relative overflow-hidden border border-gold/25 aspect-[4/5] max-w-sm mx-auto bg-amethyst">
+            <img
+              src="./assets/feed_1_DcKMcW4RG8Y.jpg"
+              alt="Agostina Diaz - Magia Cósmica 33"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent"></div>
           </div>
-          <div class="p-4 border border-gold/15 bg-plum/50">
-            <i data-lucide="sparkles" class="w-4 h-4 text-gold mb-2" stroke-width="1.5"></i>
-            <p class="font-serif text-xl text-bone">Diagnóstico previo</p>
-            <p class="text-xs text-mist mt-1">No todo problema necesita el mismo ritual; evaluamos primero.</p>
-          </div>
+        </div>
+        <div class="md:col-span-7 space-y-5 reveal">
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Quién está detrás de Magia Cósmica 33</span>
+          <h3 class="editorial-title text-3xl sm:text-5xl text-bone">
+            Soy <span class="font-script text-goldLight text-5xl sm:text-6xl font-normal px-1">Agostina Diaz</span>
+          </h3>
+          <p class="text-sm sm:text-base text-mist leading-relaxed">
+            Bruja, hechicera, tarotista y médium. Trabajo con <strong class="text-bone font-medium">Tarot, Mesa Cuántica, Cirugía Astral, Runas Vikingas y Brujas, Radiestesia, Apometría Cuántica, Curanderismo de Campo, Herbolaria y Registros Akáshicos</strong> desde Zapala, Neuquén hacia todo el país.
+          </p>
+          <p class="text-sm sm:text-base text-mist leading-relaxed">
+            Creo en la magia con coherencia: pedir, actuar y sostener. Por eso mis lecturas se entregan con audio y consejo oracular claro, y todo trabajo ritual parte de una evaluación energética honesta.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Strategic FAQ Accordion -->
-  <section id="faq" class="py-20 sm:py-28 bg-plum/45 border-t border-gold/15">
+  <section id="faq" class="py-20 sm:py-28 border-t border-gold/15">
     <div class="max-w-3xl mx-auto px-5 sm:px-8">
       <div class="mb-12 reveal">
-        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Antes de consultar</span>
+        <span class="text-[11px] uppercase tracking-[0.22em] text-gold block">Lo que más me preguntan</span>
         <h2 class="editorial-title text-3xl sm:text-5xl text-bone mt-2">Preguntas Frecuentes</h2>
       </div>
       <div class="divide-y divide-gold/15 border-y border-gold/15" id="faq-list">
@@ -382,81 +492,85 @@
   </section>
 
   <!-- Footer -->
-  <footer class="py-12 border-t border-gold/15 text-xs text-mist">
+  <footer class="py-12 border-t border-gold/15 bg-amethyst/30 text-xs text-mist">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
-        <p class="font-serif text-xl text-bone">Magia Cósmica 33</p>
-        <p class="mt-1">Zapala, Neuquén · Atención Online y Envíos · +54 9 2942 600957</p>
+        <p class="font-serif text-xl text-bone">Magia Cósmica 33 · Agostina Diaz</p>
+        <p class="mt-1">Zapala, Neuquén · Atención Online a todo el país · WhatsApp +54 9 2942 600957</p>
       </div>
       <p class="text-[11px] uppercase tracking-[0.18em] text-gold/80">Propuesta Interactiva · Magia Cósmica 33</p>
     </div>
   </footer>
 
   <!-- Subtle Floating Demo Badge (Desktop) -->
-  <div class="hidden md:flex fixed bottom-5 left-5 z-30 items-center gap-2 px-3.5 py-2 bg-plum/90 backdrop-blur-md border border-gold/25 text-[11px] tracking-[0.14em] uppercase text-mist">
+  <div class="hidden md:flex fixed bottom-5 left-5 z-30 items-center gap-2 px-3.5 py-2 bg-amethyst/90 backdrop-blur-md border border-gold/25 text-[11px] tracking-[0.14em] uppercase text-mist">
     <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
     <span>Propuesta Interactiva · Magia Cósmica 33</span>
   </div>
 
   <!-- Mobile App-Style Floating Bottom Bar -->
-  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-obsidian/90 backdrop-blur-lg border-t border-gold/20 px-4 py-2.5 flex items-center justify-around">
-    <a href="#guia" class="flex flex-col items-center gap-1 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
-      <i data-lucide="compass" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-      <span>Guía</span>
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-obsidian/95 backdrop-blur-lg border-t border-gold/20 px-3 py-2 flex items-center justify-around">
+    <a href="#oraculo" class="flex flex-col items-center justify-center min-h-[44px] px-2 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
+      <i data-lucide="compass" class="w-4 h-4 text-gold mb-0.5" stroke-width="1.5"></i>
+      <span>Oráculo</span>
     </a>
-    <a href="#catalogo" class="flex flex-col items-center gap-1 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
-      <i data-lucide="layout-grid" class="w-4 h-4 text-gold" stroke-width="1.5"></i>
-      <span>Catálogo</span>
+    <a href="#catalogo" class="flex flex-col items-center justify-center min-h-[44px] px-2 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
+      <i data-lucide="layout-grid" class="w-4 h-4 text-gold mb-0.5" stroke-width="1.5"></i>
+      <span>Tarifario</span>
     </a>
-    <button onclick="toggleCart()" class="flex items-center gap-2 px-4 py-2 bg-gold text-obsidian text-[11px] uppercase tracking-[0.14em] font-semibold">
+    <a href="#grimorio" class="flex flex-col items-center justify-center min-h-[44px] px-2 text-[10px] uppercase tracking-wider text-mist hover:text-gold">
+      <i data-lucide="flame" class="w-4 h-4 text-gold mb-0.5" stroke-width="1.5"></i>
+      <span>Rituales</span>
+    </a>
+    <button onclick="toggleCart()" class="cursor-pointer flex items-center gap-2 px-3.5 py-2.5 bg-gold text-obsidian text-[11px] uppercase tracking-[0.12em] font-semibold min-h-[44px]">
       <i data-lucide="shopping-bag" class="w-3.5 h-3.5" stroke-width="1.5"></i>
-      <span>Consulta (<span id="mobile-cart-badge">0</span>)</span>
+      <span><span id="mobile-cart-badge">0</span> · <span id="mobile-cart-total">$0</span></span>
     </button>
   </div>
 
-  <!-- Slide-over Drawer -->
+  <!-- Slide-Over Concierge Drawer -->
   <div id="cart-overlay" onclick="toggleCart()" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden"></div>
-  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:max-w-md bg-plum border-l border-gold/25 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:max-w-md bg-amethyst border-l border-gold/25 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
     <div class="p-5 sm:p-6 border-b border-gold/15 flex items-center justify-between">
       <div>
-        <span class="text-[10px] uppercase tracking-[0.2em] text-gold block">Resumen directo</span>
-        <h3 class="font-serif text-2xl text-bone">Tu Consulta / Pedido</h3>
+        <span class="text-[10px] uppercase tracking-[0.2em] text-gold block">Concierge WhatsApp</span>
+        <h3 class="font-serif text-2xl text-bone">Tu Consulta / Reserva</h3>
       </div>
-      <button onclick="toggleCart()" class="w-9 h-9 border border-gold/25 text-mist hover:text-gold hover:border-gold flex items-center justify-center transition-colors" aria-label="Cerrar">
+      <button onclick="toggleCart()" class="cursor-pointer w-10 h-10 border border-gold/25 text-mist hover:text-gold hover:border-gold flex items-center justify-center transition-colors" aria-label="Cerrar">
         <i data-lucide="x" class="w-4 h-4" stroke-width="1.5"></i>
       </button>
     </div>
 
     <div id="cart-items" class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-3">
-      <!-- Items -->
+      <!-- Dynamic items -->
     </div>
 
-    <div class="p-5 sm:p-6 border-t border-gold/15 bg-obsidian/80 space-y-3.5">
+    <div class="p-5 sm:p-6 border-t border-gold/15 bg-obsidian/85 space-y-3.5">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
           <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Tu nombre</label>
-          <input id="client-name" type="text" placeholder="Ej: Camila" class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
+          <input id="client-name" type="text" placeholder="Ej: Joha / Camila" class="w-full px-3 py-2 bg-amethyst border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
         </div>
         <div>
           <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Modalidad</label>
-          <select id="client-mode" class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold">
-            <option value="Online (WhatsApp / Videollamada)">Online</option>
+          <select id="client-mode" class="w-full px-3 py-2 bg-amethyst border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold">
+            <option value="Online (Audio + Foto / Archivo)">Online (Audio/Archivo)</option>
             <option value="Presencial (Zapala, Neuquén)">Zapala Presencial</option>
-            <option value="Envío Tienda Holística">Envío Tienda</option>
+            <option value="Envío Tienda / Baño Preparado">Envío Tienda / Velas</option>
           </select>
         </div>
       </div>
       <div>
-        <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Detalle breve (opcional)</label>
-        <input id="client-note" type="text" placeholder="Ej: Quiero consultar por diagnóstico laboral..." class="w-full px-3 py-2 bg-plum border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
+        <label class="text-[10px] uppercase tracking-[0.16em] text-mist block mb-1">Tema o ritual a consultar (opcional)</label>
+        <input id="client-note" type="text" placeholder="Ej: Quiero ver el área laboral / limpieza..." class="w-full px-3 py-2 bg-amethyst border border-gold/20 text-sm text-bone focus:outline-none focus:border-gold" />
       </div>
       <div class="flex items-center justify-between pt-1">
-        <span class="text-xs uppercase tracking-[0.16em] text-mist">Total estimado</span>
+        <span class="text-xs uppercase tracking-[0.16em] text-mist">Subtotal oficial</span>
         <span id="cart-total" class="font-serif text-2xl text-goldLight">$0</span>
       </div>
-      <button onclick="sendToWhatsApp()" class="w-full py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors flex items-center justify-center gap-2">
+      <button onclick="sendToWhatsApp()" class="cursor-pointer w-full py-3.5 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-goldLight transition-colors flex items-center justify-center gap-2 min-h-[44px]">
         <i data-lucide="message-circle" class="w-4 h-4" stroke-width="1.5"></i>
-        <span>Enviar pedido por WhatsApp</span>
+        <span>Enviar Reserva por WhatsApp</span>
       </button>
       <p id="cart-msg" class="text-xs text-center text-goldLight hidden"></p>
     </div>
@@ -465,136 +579,317 @@
   <script>
     const WHATSAPP_NUMBER = '5492942600957';
 
-    // Strictly clean, text-free photography from fotos_limpias/
+    // 100% Real Services & Prices extracted from 08_LOW_COST_slide_01..03.jpg, 09_REGISTROS_AKASHI, 10_LENORMAND_FORMAC & 06_Tienda_Online
+    // Strictly clean, text-free photographs from fotos_limpias/
     const CATALOG = [
       {
-        id: 'tarot-low-cost',
-        cat: 'tarot',
-        badge: 'LOW COST',
-        title: 'Lectura Tarot Express (1 a 3 preguntas)',
-        desc: 'Para dudas puntuales de vínculos, trabajo o decisiones inmediatas. Respuesta clara por audio y foto.',
-        price: 8500,
+        id: 'pendulo-5',
+        cat: 'lecturas',
+        badge: 'LOW COST · $2.500',
+        title: '5 Preguntas al Péndulo + Consejo Oracular',
+        desc: 'Respuestas puntuales y certeras al péndulo más un consejo oracular integrador para decisiones inmediatas.',
+        price: 2500,
         img: './assets/feed_2_DTIq_sxkQC2.jpg'
       },
       {
-        id: 'tarot-completa',
-        cat: 'tarot',
-        badge: 'MÁS PEDIDA',
-        title: 'Sesión Completa Tarot + Videncia',
-        desc: 'Panorama integral de tu situación actual, energías disponibles y lectura directa sin filtro.',
-        price: 18000,
+        id: 'tarot-3',
+        cat: 'lecturas',
+        badge: 'MÁS PEDIDA · IG',
+        title: '3 Preguntas de Tarot + Consejo Oracular',
+        desc: 'Lectura enfocada en 3 preguntas concretas con consejo oracular sobre el tema hablado. Entrega por audio y foto.',
+        price: 4000,
         img: './assets/hero_altar_editorial.jpg'
       },
       {
-        id: 'diagnostico-previo',
-        cat: 'rituales',
-        badge: 'PASO PREVIO',
-        title: 'Diagnóstico Energético Previo al Ritual',
-        desc: 'Evaluación indispensable para identificar qué está bloqueando tu camino antes de trabajar.',
-        price: 10000,
+        id: 'cuatro-cuerpos-base',
+        cat: 'lecturas',
+        badge: 'LECTURA ÁURICA',
+        title: 'Lectura 4 Cuerpos (Físico, Mental, Emocional, Espiritual)',
+        desc: 'Radiografía energética de tus 4 cuerpos para detectar dónde estás perdiendo fuerza y cómo volver a tu eje.',
+        price: 4500,
         img: './assets/feed_2_DTIq_sxkQC2.jpg'
       },
       {
-        id: 'ritual-abrecaminos',
-        cat: 'rituales',
-        badge: 'ALTA MAGIA',
-        title: 'Ritual Abrecaminos & Abundancia',
-        desc: 'Para destrabar trabajo, atraer clientes y ventas, recuperar dinero o estabilizar tu flujo económico.',
-        price: 35000,
+        id: 'tarot-5',
+        cat: 'lecturas',
+        badge: 'TAROT PROFUNDO',
+        title: '5 Preguntas de Tarot + Consejo Oracular',
+        desc: 'Exploración detallada de 5 dudas clave sobre vínculos, trabajo o decisiones complejas, con cierre oracular.',
+        price: 5800,
         img: './assets/hero_altar_editorial.jpg'
       },
       {
-        id: 'limpieza-energetica',
-        cat: 'rituales',
-        badge: 'PROTECCIÓN',
-        title: 'Limpieza & Corte de Lazos / Envidias',
-        desc: 'Corte de cargas densas, vampiros energéticos y recuperación de claridad mental.',
-        price: 32000,
+        id: 'cuatro-cuerpos-completo',
+        cat: 'lecturas',
+        badge: 'PANORAMA 360°',
+        title: 'Lectura 4 Cuerpos + Área Amor, Trabajo y Economía',
+        desc: 'Combina el estado de tus 4 cuerpos con el análisis completo de tus vínculos, trabajo y flujo económico.',
+        price: 8800,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
+        id: 'mesa-descarga',
+        cat: 'mesa_cuantica',
+        badge: 'MESA CUÁNTICA',
+        title: 'Descarga Energética + Armonización de Chakras',
+        desc: 'Sesión express para aliviar agotamiento mental y pesadez mediante descarga y alineación de centros energéticos.',
+        price: 7000,
         img: './assets/tienda_holistica_velas.jpg'
       },
       {
+        id: 'mesa-abrecaminos',
+        cat: 'mesa_cuantica',
+        badge: 'MESA CUÁNTICA',
+        title: 'Armonización de Chakras + Abre Caminos',
+        desc: 'Equilibra tu campo energético y activa el movimiento en oportunidades laborales, clientes o proyectos.',
+        price: 8800,
+        img: './assets/tienda_holistica_velas.jpg'
+      },
+      {
+        id: 'mesa-estudios-economia',
+        cat: 'mesa_cuantica',
+        badge: 'MESA CUÁNTICA',
+        title: 'Abre Caminos de Estudios + Economía y Emprendimiento',
+        desc: 'Incluye armonización + apertura de caminos para exámenes/estudios y flujo de ventas o emprendimientos.',
+        price: 9900,
+        img: './assets/feed_2_DTIq_sxkQC2.jpg'
+      },
+      {
+        id: 'mesa-limpieza',
+        cat: 'mesa_cuantica',
+        badge: 'MESA CUÁNTICA',
+        title: 'Limpieza Energética + Armonización',
+        desc: 'Barrido profundo de densidad, envidias o cargas acumuladas seguido de armonización integral para recuperar la paz.',
+        price: 13900,
+        img: './assets/tienda_holistica_velas.jpg'
+      },
+      {
+        id: 'mesa-triada-completa',
+        cat: 'mesa_cuantica',
+        badge: 'TRATAMIENTO 3 EN 1',
+        title: 'Limpieza + Armonización + Abre Caminos',
+        desc: 'El tratamiento más completo de Mesa Cuántica: limpia bloqueos previos, armoniza tus chakras y abre caminos.',
+        price: 17900,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
+        id: 'evaluacion-express',
+        cat: 'evaluacion_rituales',
+        badge: 'PRE-RITUAL EXPRESS',
+        title: 'Evaluación Energética Express',
+        desc: 'Diagnóstico puntual previo para detectar si hay bloqueos, mal de ojo o trabajos antes de elegir un ritual.',
+        price: 12900,
+        img: './assets/feed_2_DTIq_sxkQC2.jpg'
+      },
+      {
+        id: 'evaluacion-completa',
+        cat: 'evaluacion_rituales',
+        badge: 'DIAGNÓSTICO COMPLETO',
+        title: 'Evaluación Energética Completa',
+        desc: 'Estudio exhaustivo de tu campo espiritual, vincular y laboral para definir el trabajo exacto del Catálogo Ritual.',
+        price: 30000,
+        img: './assets/hero_altar_editorial.jpg'
+      },
+      {
         id: 'registros-akashicos',
-        cat: 'registros',
-        badge: 'CANALIZACIÓN',
-        title: 'Lectura de Registros Akáshicos',
-        desc: 'Conexión con la memoria de tu alma para sanar patrones repetitivos y propósito.',
-        price: 22000,
+        cat: 'formacion_tienda',
+        badge: '45 A 50 MIN · AUDIO',
+        title: 'Sesión de Registros Akáshicos (5 Preguntas + Guía)',
+        desc: 'Comprendé e integrá los mensajes de tus guías. Se entrega todo por audio y archivo + consejo oracular.',
+        price: 18000,
         img: './assets/feed_1_DcKMcW4RG8Y.jpg'
       },
       {
         id: 'formacion-lenormand',
-        cat: 'registros',
-        badge: 'FORMACIÓN',
-        title: 'Formación Oráculo Lenormand + Guía',
-        desc: 'Aprendé a leer con método y criterio profesional. Incluye guía práctica para tarotistas.',
-        price: 45000,
+        cat: 'formacion_tienda',
+        badge: 'BARAJA GITANA · 36 CARTAS',
+        title: 'Formación Lenormand (De Cero al Gran Tablón)',
+        desc: 'Lecturas generales, vinculares, diagnóstico de brujería, Sí o No, 9 cartas y Gran Tablón (Amor, Economía, Espiritualidad).',
+        price: 35000,
         img: './assets/hero_altar_editorial.jpg'
       },
       {
-        id: 'velas-ritualizadas',
-        cat: 'tienda',
+        id: 'vela-calavera-tienda',
+        cat: 'formacion_tienda',
         badge: 'TIENDA HOLÍSTICA',
-        title: 'Velas Intencionadas & Sahumerios',
-        desc: 'Velas artesanales ritualizadas y sahumerios de herbolaria listos para tu altar o limpieza.',
+        title: 'Vela Forma Artesanal + Ungüento / Baño Preparado',
+        desc: 'Velas forma (calavera blanca, pareja, corte), baños de descarga, aceites roll-on y sahumerios preparados.',
         price: 9500,
-        img: './assets/tienda_holistica_velas.jpg'
-      },
-      {
-        id: 'rollon-cristales',
-        cat: 'tienda',
-        badge: 'TIENDA HOLÍSTICA',
-        title: 'Kit Roll-on Esencial + Cuarzos',
-        desc: 'Aceites esenciales en roll-on para protección, calma o abundancia con cristales seleccionados.',
-        price: 14000,
-        img: './assets/tienda_holistica_velas.jpg'
+        img: './assets/vela_calavera_real.jpg'
       }
     ];
 
-    const GUIDE_MATRIX = {
-      amor: {
-        rapido: 'tarot-low-cost',
-        profundo: 'tarot-completa'
+    // The 7 Real Lines extracted verbatim from 03_CATALOGO_slide_02..08.jpg
+    const GRIMOIRE_LINES = [
+      {
+        key: 'limpieza',
+        title: 'Limpieza y Destrucción',
+        subtitle: 'Slide 02 · Catálogo de Brujería y Hechicería',
+        evalRecommended: 'evaluacion-express',
+        works: [
+          'Limpieza de Brujería (cualquier línea)',
+          'Limpieza de Maldiciones y Destrucción de Pactos',
+          'Destrucción de Amarres y Dominios',
+          'Liberación de Obsesores (Personas / Hogares)',
+          'Limpieza de Trabajos de Cementerio',
+          'Despojo de Entidades del Bajo Astral',
+          'Limpieza de Casas, Negocios y Vehículos',
+          'Levantamiento de Saladuras y Corte de Envidias',
+          'Limpieza Mental, Emocional, Embarazadas y Niños'
+        ]
       },
-      dinero: {
-        rapido: 'diagnostico-previo',
-        profundo: 'ritual-abrecaminos'
+      {
+        key: 'proteccion',
+        title: 'Protecciones Espirituales',
+        subtitle: 'Slide 03 · Blindaje y Escudos',
+        evalRecommended: 'evaluacion-express',
+        works: [
+          'Atadura, Congelamiento y Alejamiento de Enemigos',
+          'Protección Simple y Protección Completa',
+          'Escudo de Invisibilidad y Escudo Áurico',
+          'Protección Psíquica, Contra Envidia y Mal de Ojo',
+          'Blindaje Energético y Protección de Maldiciones',
+          'Protección Niños (Sin Costo)',
+          'Protección Hogar, Negocios, Mascotas y Laboral',
+          'Protección Elemental (Fuego, Aire, Tierra, Agua)'
+        ]
       },
-      energia: {
-        rapido: 'diagnostico-previo',
-        profundo: 'limpieza-energetica'
+      {
+        key: 'abundancia',
+        title: 'Abundancia y Prosperidad',
+        subtitle: 'Slide 04 · Apertura Económica y Ventas',
+        evalRecommended: 'evaluacion-express',
+        works: [
+          'Abre Caminos Personas, Negocios y Abre Caminos Rápido',
+          'Destrabes Económicos y Cobra Deudas',
+          'Juicios y Temas Legales',
+          'Aumento de Ventas, Llama Clientes y Llama Trabajo',
+          'Venta de Propiedades y Vehículos',
+          'Llama Dorada y Éxito (Ofrenda)',
+          'Suerte del Jugador (Casino)'
+        ]
       },
-      proposito: {
-        rapido: 'registros-akashicos',
-        profundo: 'formacion-lenormand'
+      {
+        key: 'parejas',
+        title: 'Parejas / Individual',
+        subtitle: 'Slide 05 · Vínculos y Empoderamiento',
+        evalRecommended: 'evaluacion-completa',
+        works: [
+          'Endulzamientos, Retornos, Amarres y Unión de Pareja',
+          'Purificación Sexual y Purificación Vincular',
+          'Reconexión Vincular y Atracción de Amor',
+          'Potenciador Sexual y Amor Propio',
+          'Empoderamiento Reina del Infierno',
+          'Empoderamiento Masculino y Despierta tu Dios/Diosa Interior',
+          'Anulación Sexual'
+        ]
+      },
+      {
+        key: 'curanderismo',
+        title: 'Curanderismo & Magia de Campo',
+        subtitle: 'Slide 06 · Sanación Tradicional',
+        evalRecommended: 'mesa-limpieza',
+        works: [
+          'Susto, Ojeo, Empacho y Pata de Cabra',
+          'Culebrilla, Verrugas, Quemaduras y Aftas / Abscesos',
+          'Muela, Cefalea, Nervios, Pesadillas y Dolores Varios',
+          'Parásitos, Asma, Cándida y Caída de Cabello',
+          'Tabaquismo y Alcoholismo',
+          'Moquillo Animales y Gusanos',
+          'Saladuras y Liberación de Maleficios'
+        ]
+      },
+      {
+        key: 'hechizos',
+        title: 'Hechizos Personalizados',
+        subtitle: 'Slide 07 · Peticiones Puntuales',
+        evalRecommended: 'evaluacion-express',
+        works: [
+          'Salud, Amor, Dinero, Abundancia y Prosperidad',
+          'Protección Mal de Ojo, Energías Negativas y Envidias',
+          'Suerte y Estudios / Exámenes',
+          'Intuición y Sueños Lúcidos',
+          'Seguridad, Empoderamiento, Armonía y Paz'
+        ]
+      },
+      {
+        key: 'talleres',
+        title: 'Talleres Online / Presencial',
+        subtitle: 'Slide 08 · Escuela Magia Cósmica 33',
+        evalRecommended: 'formacion-lenormand',
+        works: [
+          'Sanación de Útero y Linaje Materno',
+          'Taller de Protecciones Espirituales',
+          'Armonización de Chakras y Sanaciones Populares',
+          'Taller de Velas Forma',
+          'Detección de Brujerías y Trabajos Oscuros',
+          'Taller de las Diosas y Formación Lenormand'
+        ]
+      }
+    ];
+
+    const GUIDE_STEPS = {
+      tarot_dudas: {
+        expressTitle: '3 Preguntas de Tarot ($4.000)',
+        expressDesc: 'Ideal para despejar 3 dudas puntuales con consejo oracular incluido.',
+        expressId: 'tarot-3',
+        completoTitle: 'Lectura 4 Cuerpos + Amor/Trabajo/Economía ($8.800)',
+        completoDesc: 'Radiografía completa de tus 4 cuerpos y tus 3 áreas vitales.',
+        completoId: 'cuatro-cuerpos-completo'
+      },
+      cansancio_chakras: {
+        expressTitle: 'Descarga + Armonización de Chakras ($7.000)',
+        expressDesc: 'Alivio inmediato en Mesa Cuántica para pesadez y cansancio mental.',
+        expressId: 'mesa-descarga',
+        completoTitle: 'Limpieza + Armonización + Abre Caminos ($17.900)',
+        completoDesc: 'Tratamiento 3 en 1 en Mesa Cuántica para limpiar y destrabar tu energía.',
+        completoId: 'mesa-triada-completa'
+      },
+      alta_magia: {
+        expressTitle: 'Evaluación Energética Express ($12.900)',
+        expressDesc: 'Diagnóstico previo indispensable para definir qué ritual o limpieza necesitás.',
+        expressId: 'evaluacion-express',
+        completoTitle: 'Evaluación Energética Completa ($30.000)',
+        completoDesc: 'Estudio integral para casos complejos de brujería, saladuras, pareja o negocios.',
+        completoId: 'evaluacion-completa'
+      },
+      alma_formacion: {
+        expressTitle: 'Sesión de Registros Akáshicos ($18.000)',
+        expressDesc: '45 a 50 min con tus guías, 5 preguntas + audio, archivo y consejo oracular.',
+        expressId: 'registros-akashicos',
+        completoTitle: 'Formación Oráculo Lenormand ($35.000)',
+        completoDesc: 'Dominá las 36 cartas de la Baraja Gitana, diagnóstico de brujería y Gran Tablón.',
+        completoId: 'formacion-lenormand'
       }
     };
 
     const FAQS = [
       {
-        q: '¿Necesito hacer un diagnóstico previo antes de contratar un ritual o trabajo de alta magia?',
-        a: 'Sí. Cada situación tiene una energía y un objetivo diferente. El diagnóstico previo permite identificar qué está bloqueando realmente tu camino para no pedir sin dirección y trabajar sobre lo que necesitás transformar.'
+        q: '¿Por qué necesito una Evaluación Energética ($12.900 Express / $30.000 Completa) antes de un ritual?',
+        a: 'Porque no todo problema económico, vincular o energético se resuelve con el mismo ritual. La evaluación previa permite detectar qué está bloqueando realmente tu camino (envidias, saladuras, cierres o trabajos previos) para ir directo a la raíz.'
       },
       {
-        q: '¿Cómo sé qué tipo de lectura de tarot o ritual necesito según mi situación?',
-        a: 'Podés usar la Guía en 2 Pasos de arriba según tu tema (amor, dinero, limpieza o propósito) o sumar la consulta que más te resuene y contarme brevemente tu caso al enviarla por WhatsApp.'
+        q: '¿Qué diferencia hay entre las Lecturas Low Cost ($2.500 a $8.800) y la Mesa Cuántica ($7.000 a $17.900)?',
+        a: 'Las lecturas de Tarot, Péndulo y 4 Cuerpos te dan claridad, respuestas y consejo oracular sobre tu situación. La Mesa Cuántica es un tratamiento energético activo que descarga densidad, limpia tu campo, armoniza chakras y abre caminos.'
       },
       {
-        q: '¿Qué diferencia hay entre las lecturas Low Cost, una sesión completa y los Registros Akáshicos?',
-        a: 'La lectura Low Cost responde 1 a 3 preguntas puntuales; la Sesión Completa profundiza en todo tu panorama con Tarot y Videncia; y los Registros Akáshicos trabajan a nivel álmico sobre patrones y propósito.'
+        q: '¿Cómo es la Sesión de Registros Akáshicos y cómo se entrega?',
+        a: 'Dura entre 45 y 50 minutos, incluye 5 preguntas sobre el tema que desees trabajar con una guía específica para armarlas, un consejo oracular complementario, y se entrega todo en audio y archivo para que puedas volver a escucharlo.'
       },
       {
-        q: '¿Los rituales y lecturas funcionan a distancia si no vivo en Zapala / Neuquén?',
-        a: 'Totalmente. La energía no tiene distancia física: atiendo 100% online a todo el país y exterior por WhatsApp o videollamada, y realizo envíos de la Tienda Holística.'
+        q: '¿Las sesiones, limpiezas y rituales funcionan a distancia si no vivo en Zapala (Neuquén)?',
+        a: 'Sí, atiendo 100% online a toda Argentina y el exterior con la misma efectividad (y también presencial en Zapala o con envío de velas forma, ungüentos y baños preparados).'
       },
       {
-        q: '¿Cómo se coordina el turno, el pago (transferencia) y los envíos de la tienda holística?',
-        a: 'Agregás tu servicio o producto a "Consulta", tocás Enviar por WhatsApp y te llega el mensaje armado con tu elección. Coordinamos horario, abonás por transferencia y confirmamos tu turno o despacho.'
+        q: '¿Cómo reservo mi lectura o sesión y cómo es el pago?',
+        a: 'Sumás las lecturas o sesiones que quieras a "Mi Consulta", tocás Enviar Reserva por WhatsApp y ya me llega el detalle con el subtotal exacto. Te paso el alias para transferir y coordinamos tu entrega o turno.'
       }
     ];
 
     let cart = [];
     let currentCat = 'all';
     let selectedArea = null;
+    let activeGrimoireKey = 'limpieza';
 
     function formatARS(n) {
       return '$' + n.toLocaleString('es-AR');
@@ -605,10 +900,10 @@
       const items = currentCat === 'all' ? CATALOG : CATALOG.filter(i => i.cat === currentCat);
       grid.innerHTML = items.map(item => `
         <article class="hairline-card flex flex-col group">
-          <div class="relative h-52 overflow-hidden bg-obsidian">
+          <div class="relative h-48 overflow-hidden bg-obsidian">
             <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-plum via-transparent to-transparent"></div>
-            <span class="absolute top-3.5 left-3.5 px-2.5 py-1 bg-obsidian/85 border border-gold/30 text-[10px] uppercase tracking-[0.18em] text-gold">${item.badge}</span>
+            <div class="absolute inset-0 bg-gradient-to-t from-amethyst via-transparent to-transparent"></div>
+            <span class="absolute top-3.5 left-3.5 px-2.5 py-1 bg-obsidian/90 border border-gold/30 text-[10px] uppercase tracking-[0.18em] text-goldLight">${item.badge}</span>
           </div>
           <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-5">
             <div>
@@ -617,12 +912,12 @@
             </div>
             <div class="pt-4 border-t border-gold/15 flex items-center justify-between">
               <div>
-                <span class="text-[10px] uppercase tracking-[0.16em] text-mist block">Valor ref.</span>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-mist block">Arancel oficial</span>
                 <span class="font-serif text-2xl text-goldLight">${formatARS(item.price)}</span>
               </div>
-              <button onclick="addToCart('${item.id}')" class="inline-flex items-center gap-1.5 px-4 py-2 border border-gold/40 text-gold hover:bg-gold hover:text-obsidian text-xs uppercase tracking-[0.14em] font-semibold transition-colors">
+              <button onclick="addToCart('${item.id}')" class="cursor-pointer inline-flex items-center gap-1.5 px-4 py-2.5 border border-gold/40 text-goldLight hover:bg-gold hover:text-obsidian text-xs uppercase tracking-[0.14em] font-semibold transition-colors min-h-[42px]">
                 <i data-lucide="plus" class="w-3.5 h-3.5" stroke-width="1.5"></i>
-                <span>Agregar</span>
+                <span>Sumar</span>
               </button>
             </div>
           </div>
@@ -636,15 +931,72 @@
       document.querySelectorAll('.filter-btn').forEach(btn => {
         const active = btn.dataset.cat === cat;
         btn.className = active
-          ? 'filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors'
-          : 'filter-btn px-4 py-2 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors';
+          ? 'cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] bg-gold text-obsidian font-semibold transition-colors min-h-[40px]'
+          : 'cursor-pointer filter-btn px-4 py-2.5 text-xs uppercase tracking-[0.14em] border border-gold/25 text-mist hover:text-bone transition-colors min-h-[40px]';
       });
       renderCatalog();
     }
 
-    // 2-Step Guided Selector
+    function renderGrimoire() {
+      const tabsEl = document.getElementById('grimoire-tabs');
+      tabsEl.innerHTML = GRIMOIRE_LINES.map(line => {
+        const active = line.key === activeGrimoireKey;
+        return `
+          <button onclick="setGrimoireLine('${line.key}')" class="cursor-pointer px-4 py-2.5 text-xs uppercase tracking-[0.14em] transition-colors min-h-[40px] ${
+            active ? 'bg-burgundy text-bone border border-gold/50 font-semibold' : 'bg-amethyst/60 border border-gold/20 text-mist hover:text-bone'
+          }">
+            ${line.title}
+          </button>
+        `;
+      }).join('');
+
+      const line = GRIMOIRE_LINES.find(l => l.key === activeGrimoireKey);
+      const evalItem = CATALOG.find(i => i.id === line.evalRecommended);
+      const panelEl = document.getElementById('grimoire-panel');
+      panelEl.innerHTML = `
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-gold/15">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.2em] text-gold block">${line.subtitle}</span>
+            <h3 class="font-serif text-3xl text-bone mt-1">${line.title}</h3>
+          </div>
+          <button onclick="selectRitualWork('${line.title}', '${evalItem.id}')" class="cursor-pointer inline-flex items-center gap-2 px-5 py-3 bg-gold text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:bg-goldLight transition-colors min-h-[44px]">
+            <i data-lucide="sparkles" class="w-4 h-4" stroke-width="1.5"></i>
+            <span>Consultar esta línea + ${evalItem.title.split('(')[0].trim()} (${formatARS(evalItem.price)})</span>
+          </button>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-6">
+          ${line.works.map(w => `
+            <button onclick="selectRitualWork('${w.replace(/'/g, "\\'")}', '${evalItem.id}')" class="cursor-pointer text-left p-3.5 border border-gold/15 bg-obsidian/60 hover:border-gold/50 flex items-center justify-between gap-3 group transition-colors">
+              <span class="text-xs sm:text-sm text-bone/90 group-hover:text-goldLight transition-colors">${w}</span>
+              <i data-lucide="plus-circle" class="w-4 h-4 text-gold/70 group-hover:text-gold shrink-0" stroke-width="1.5"></i>
+            </button>
+          `).join('')}
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    function setGrimoireLine(key) {
+      activeGrimoireKey = key;
+      renderGrimoire();
+    }
+
+    function selectRitualWork(workName, evalId) {
+      addToCart(evalId);
+      const noteInput = document.getElementById('client-note');
+      noteInput.value = `Interés en ritual/trabajo: ${workName}`;
+      toggleCart(true);
+    }
+
+    // 2-Step Oracular Guide
     function setGuideArea(area) {
       selectedArea = area;
+      const cfg = GUIDE_STEPS[area];
+      document.getElementById('depth-title-1').textContent = cfg.expressTitle;
+      document.getElementById('depth-desc-1').textContent = cfg.expressDesc;
+      document.getElementById('depth-title-2').textContent = cfg.completoTitle;
+      document.getElementById('depth-desc-2').textContent = cfg.completoDesc;
+
       document.getElementById('guide-step-1').classList.add('hidden');
       document.getElementById('guide-step-2').classList.remove('hidden');
       document.getElementById('step-dot-2').classList.replace('border-gold/25', 'border-gold');
@@ -652,12 +1004,16 @@
     }
 
     function setGuideDepth(depth) {
-      const itemId = GUIDE_MATRIX[selectedArea]?.[depth] || 'tarot-completa';
+      const cfg = GUIDE_STEPS[selectedArea];
+      const itemId = depth === 'express' ? cfg.expressId : cfg.completoId;
       const item = CATALOG.find(i => i.id === itemId);
+
       document.getElementById('guide-step-2').classList.add('hidden');
       document.getElementById('guide-result').classList.remove('hidden');
       document.getElementById('step-dot-3').classList.replace('border-gold/25', 'border-gold');
       document.getElementById('step-dot-3').classList.replace('text-mist', 'text-gold');
+
+      document.getElementById('guide-rec-badge').textContent = item.badge;
       document.getElementById('guide-rec-title').textContent = item.title;
       document.getElementById('guide-rec-desc').textContent = item.desc;
       document.getElementById('guide-rec-price').textContent = formatARS(item.price);
@@ -688,8 +1044,13 @@
       updateCartUI();
     }
 
-    function removeFromCart(id) {
-      cart = cart.filter(c => c.id !== id);
+    function changeQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(c => c.id !== id);
+      }
       updateCartUI();
     }
 
@@ -698,6 +1059,7 @@
       const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
       document.getElementById('cart-badge').textContent = count;
       document.getElementById('mobile-cart-badge').textContent = count;
+      document.getElementById('mobile-cart-total').textContent = formatARS(total);
       document.getElementById('cart-total').textContent = formatARS(total);
 
       const container = document.getElementById('cart-items');
@@ -705,20 +1067,24 @@
         container.innerHTML = `
           <div class="text-center py-14 text-mist space-y-3">
             <i data-lucide="moon" class="w-7 h-7 text-gold/60 mx-auto" stroke-width="1.3"></i>
-            <p class="text-sm">Todavía no sumaste ningún servicio o producto.</p>
-            <p class="text-xs text-mist/70">Elegí del catálogo para armar tu consulta a WhatsApp.</p>
+            <p class="text-sm">Tu consulta está vacía.</p>
+            <p class="text-xs text-mist/70">Sumá lecturas ($2.500 a $8.800), Mesa Cuántica o Evaluación Energética para armar tu mensaje a WhatsApp.</p>
           </div>`;
         lucide.createIcons();
         return;
       }
 
       container.innerHTML = cart.map(item => `
-        <div class="p-3.5 border border-gold/15 bg-obsidian/60 flex items-center justify-between gap-3">
-          <div>
-            <p class="text-sm font-medium text-bone">${item.title}</p>
-            <p class="text-xs text-goldLight mt-0.5">${item.qty} x ${formatARS(item.price)}</p>
+        <div class="p-3.5 border border-gold/20 bg-obsidian/70 flex items-center justify-between gap-3">
+          <div class="min-w-0 flex-1">
+            <p class="text-sm font-medium text-bone truncate">${item.title}</p>
+            <p class="text-xs text-goldLight mt-0.5">${formatARS(item.price)} c/u · Subtotal ${formatARS(item.price * item.qty)}</p>
           </div>
-          <button onclick="removeFromCart('${item.id}')" class="text-xs text-mist hover:text-gold px-2 py-1">Quitar</button>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="changeQty('${item.id}', -1)" class="cursor-pointer w-7 h-7 border border-gold/25 text-mist hover:text-bone flex items-center justify-center text-xs">−</button>
+            <span class="text-xs font-semibold text-bone w-5 text-center">${item.qty}</span>
+            <button onclick="changeQty('${item.id}', 1)" class="cursor-pointer w-7 h-7 border border-gold/25 text-mist hover:text-bone flex items-center justify-center text-xs">+</button>
+          </div>
         </div>
       `).join('');
     }
@@ -735,7 +1101,7 @@
     function sendToWhatsApp() {
       const msgEl = document.getElementById('cart-msg');
       if (cart.length === 0) {
-        msgEl.textContent = 'Sumá al menos un servicio o producto antes de enviar.';
+        msgEl.textContent = 'Sumá al menos una lectura o sesión antes de enviar.';
         msgEl.classList.remove('hidden');
         return;
       }
@@ -746,13 +1112,13 @@
       const lines = cart.map(i => `- ${i.qty}x ${i.title} (${formatARS(i.price * i.qty)})`).join('\n');
       const total = formatARS(cart.reduce((s, i) => s + i.price * i.qty, 0));
 
-      const text = `*Nueva Consulta - Magia Cósmica 33*\n` +
+      const text = `*Nueva Reserva / Consulta - Magia Cósmica 33*\n` +
         `Nombre: ${name}\n` +
         `Modalidad: ${mode}\n\n` +
-        `*Detalle seleccionado:*\n${lines}\n\n` +
-        `Total ref.: ${total}` +
-        (note ? `\nConsulta: ${note}` : '') +
-        `\n\n¿Me pasás disponibilidad y alias para transferir?`;
+        `*Servicios seleccionados:*\n${lines}\n\n` +
+        `*Total oficial:* ${total}` +
+        (note ? `\n*Nota / Ritual:* ${note}` : '') +
+        `\n\n¿Me pasás el alias para transferir y coordinar?`;
 
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
     }
@@ -761,7 +1127,7 @@
       const list = document.getElementById('faq-list');
       list.innerHTML = FAQS.map((f, idx) => `
         <div class="faq-item" data-open="false" id="faq-item-${idx}">
-          <button onclick="toggleFaq(${idx})" class="w-full py-5 text-left flex items-center justify-between gap-4 hover:text-goldLight transition-colors">
+          <button onclick="toggleFaq(${idx})" class="cursor-pointer w-full py-5 text-left flex items-center justify-between gap-4 hover:text-goldLight transition-colors">
             <span class="font-serif text-xl sm:text-2xl text-bone">${f.q}</span>
             <i data-lucide="plus" id="faq-icon-${idx}" class="w-4 h-4 text-gold shrink-0 transition-transform duration-300" stroke-width="1.5"></i>
           </button>
@@ -783,7 +1149,6 @@
       icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(45deg)';
     }
 
-    // Scroll reveal IntersectionObserver
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
@@ -791,11 +1156,12 @@
           observer.unobserve(e.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
     renderCatalog();
+    renderGrimoire();
     updateCartUI();
     renderFAQs();
   </script>
